@@ -250,6 +250,17 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>НСИ</Subsystem>
+			<Subsystem>ФондИзданий</Subsystem>
+			<Subsystem>ОбслуживаниеЧитателей</Subsystem>
+			<Subsystem>Отчетность</Subsystem>
+			<Subsystem>Администрирование</Subsystem>
+			<Constant>ОсновнаяБиблиотека</Constant>
+			<Constant>СрокВыдачиПоУмолчаниюДней</Constant>
+			<Constant>МаксимумИзданийНаРуках</Constant>
+			<Enum>СтатусыЭкземпляра</Enum>
+			<Enum>ТипыЧитателей</Enum>
+			<Enum>СостоянияБронирования</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

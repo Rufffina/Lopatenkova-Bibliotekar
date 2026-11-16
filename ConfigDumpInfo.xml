@@ -1,7 +1,34 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.19">
 	<ConfigVersions>
-		<Metadata name="Configuration.ЛопатенковаРА7019461" id="7965774d-12a0-4686-a0f2-4095eb053a85" configVersion="f5fa57a96b756148bcde4e32b66e0fc100000000"/>
+		<Metadata name="Configuration.ЛопатенковаРА7019461" id="7965774d-12a0-4686-a0f2-4095eb053a85" configVersion="06c7ba3ac80c8644a330fed20388d20900000000"/>
+		<Metadata name="Constant.МаксимумИзданийНаРуках" id="78d58104-efe0-497c-9be8-fce0917a0628" configVersion="eb25109112f19640874e27e4b090c51a00000000"/>
+		<Metadata name="Constant.ОсновнаяБиблиотека" id="a8780103-8101-4cc7-8009-50f0b32b7c16" configVersion="d43b1e9499fe014ba13ba9b3453b3fb100000000"/>
+		<Metadata name="Constant.СрокВыдачиПоУмолчаниюДней" id="330645bd-5e31-4f89-bb36-177396712c6e" configVersion="63eeb3ef21c95d44b88c4896cf56751600000000"/>
+		<Metadata name="Enum.СостоянияБронирования" id="6098cb1a-1197-4962-a5f8-f8c5f901c5fd" configVersion="fe50d1f6de293e489daa4218381fea7500000000">
+			<Metadata name="Enum.СостоянияБронирования.EnumValue.Просрочено" id="55dbd5ac-84bd-42e8-9c7f-dad69043be1d"/>
+			<Metadata name="Enum.СостоянияБронирования.EnumValue.Ожидает" id="92b54bb4-ac44-4fc6-9803-d9c3983d8b29"/>
+			<Metadata name="Enum.СостоянияБронирования.EnumValue.Выполнено" id="9928ceb5-4628-43ad-9858-8d5d9a630d41"/>
+			<Metadata name="Enum.СостоянияБронирования.EnumValue.Отменено" id="a5c2a94a-a15f-41d8-b64c-c31071461c04"/>
+		</Metadata>
+		<Metadata name="Enum.СтатусыЭкземпляра" id="d146b6c0-c1c7-4741-8ce4-72e6a86dcb40" configVersion="b0adcd4b3163a249a9f13fd7b1f2947f00000000">
+			<Metadata name="Enum.СтатусыЭкземпляра.EnumValue.ВФонде" id="1edafeec-fe3f-4926-a782-844de393bc7c"/>
+			<Metadata name="Enum.СтатусыЭкземпляра.EnumValue.Забронирован" id="56c7c2eb-74e7-45fc-a7a0-7412fd79cbb5"/>
+			<Metadata name="Enum.СтатусыЭкземпляра.EnumValue.ВРемонте" id="a5cbd6a3-3d53-41e2-83d5-764331cf544f"/>
+			<Metadata name="Enum.СтатусыЭкземпляра.EnumValue.Выдан" id="e52a36a0-bc4d-485b-95be-c51c4fb3f5bf"/>
+			<Metadata name="Enum.СтатусыЭкземпляра.EnumValue.Списан" id="ecc9c4d1-a1d9-4382-bcae-6bed76f8cc10"/>
+		</Metadata>
+		<Metadata name="Enum.ТипыЧитателей" id="4e12a6a2-274c-4bcb-8e27-bb7e3330f278" configVersion="596957cc5e2a2340b5b0b0e7768f79a600000000">
+			<Metadata name="Enum.ТипыЧитателей.EnumValue.Преподаватель" id="0d8a924e-1bf4-482d-9277-caa2027e8eef"/>
+			<Metadata name="Enum.ТипыЧитателей.EnumValue.ВнешнийЧитатель" id="4557e8b2-babc-40b6-97f5-7adbc07b4ee7"/>
+			<Metadata name="Enum.ТипыЧитателей.EnumValue.Студент" id="7a7cf1c6-e27c-4a3b-8f34-2b793182d123"/>
+		</Metadata>
 		<Metadata name="Language.Русский" id="8179c18a-4f3d-43d1-9a2d-605e7e2832f1" configVersion="a7c82e1b8769fa4d813b74fed1ff687f00000000"/>
+		<Metadata name="Subsystem.Администрирование" id="14c483e0-34b8-4baf-bfce-23bf01bbb2fc" configVersion="d96149752a32444ea8357acae97acf0a00000000"/>
+		<Metadata name="Subsystem.НСИ" id="7e1e5bd1-1c7c-434b-9e0d-fed11b181ecc" configVersion="13830e5083e3464ab4aa56282d12ebcf00000000"/>
+		<Metadata name="Subsystem.НСИ.CommandInterface" id="7e1e5bd1-1c7c-434b-9e0d-fed11b181ecc.1" configVersion="e3ad7caaa92a664c987b43ce820ec2ec00000000"/>
+		<Metadata name="Subsystem.ОбслуживаниеЧитателей" id="5b280097-e4a1-4cb2-8dd0-d0773fe28900" configVersion="e78de22efa7201498adb42d91c592bc700000000"/>
+		<Metadata name="Subsystem.Отчетность" id="0fac4251-a9bf-454c-8141-b892074d5078" configVersion="333ff3a0d49fc343bf84855f0ed8fdc900000000"/>
+		<Metadata name="Subsystem.ФондИзданий" id="8dee0cb1-3865-45dc-9410-d80cc8bc2220" configVersion="68fe7837e6ab5a49ae0d689a09b7c62a00000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>
