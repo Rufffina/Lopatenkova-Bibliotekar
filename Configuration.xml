@@ -261,6 +261,20 @@
 			<Catalog>Жанры</Catalog>
 			<Catalog>РазделыКаталога</Catalog>
 			<Catalog>КатегорииЧитателей</Catalog>
+			<Catalog>Библиотеки</Catalog>
+			<Catalog>МестаХранения</Catalog>
+			<Catalog>Залы</Catalog>
+			<Catalog>Издательства</Catalog>
+			<Catalog>Авторы</Catalog>
+			<Catalog>Издания</Catalog>
+			<Catalog>ЭкземплярыИзданий</Catalog>
+			<Catalog>ВидыДокументовУдостоверяющихЛичность</Catalog>
+			<Catalog>Читатели</Catalog>
+			<Catalog>Должности</Catalog>
+			<Catalog>СотрудникиБиблиотеки</Catalog>
+			<Catalog>ПричиныСписания</Catalog>
+			<Catalog>ПоставщикиИзданий</Catalog>
+			<Catalog>РолиИсполнителейЗадач</Catalog>
 			<Enum>СтатусыЭкземпляра</Enum>
 			<Enum>ТипыЧитателей</Enum>
 			<Enum>СостоянияБронирования</Enum>

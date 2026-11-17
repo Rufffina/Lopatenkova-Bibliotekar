@@ -17,6 +17,7 @@
 			<Picture/>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.КатегорииЧитателей</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Читатели</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

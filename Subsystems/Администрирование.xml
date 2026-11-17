@@ -19,6 +19,10 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.ОсновнаяБиблиотека</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.СрокВыдачиПоУмолчаниюДней</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.МаксимумИзданийНаРуках</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Библиотеки</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Должности</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.СотрудникиБиблиотеки</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.РолиИсполнителейЗадач</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

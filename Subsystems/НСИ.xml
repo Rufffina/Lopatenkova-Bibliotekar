@@ -25,6 +25,19 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Жанры</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.РазделыКаталога</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.КатегорииЧитателей</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Библиотеки</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Залы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.МестаХранения</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Издательства</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Авторы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Издания</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ЭкземплярыИзданий</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидыДокументовУдостоверяющихЛичность</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Читатели</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Должности</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.СотрудникиБиблиотеки</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ПричиныСписания</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ПоставщикиИзданий</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

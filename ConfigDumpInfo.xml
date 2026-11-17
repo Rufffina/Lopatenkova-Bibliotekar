@@ -1,18 +1,95 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.19">
 	<ConfigVersions>
+		<Metadata name="Catalog.Авторы" id="523200cd-33dd-40f5-bfca-d8e0a55e64be" configVersion="9f4a282be85e764498f0d5244cead15200000000">
+			<Metadata name="Catalog.Авторы.Attribute.ГодРождения" id="f19bc4ac-8761-4603-8bc5-12928b0d4fbf"/>
+		</Metadata>
+		<Metadata name="Catalog.Библиотеки" id="00e047cf-bf12-41a2-8220-dae174646fa6" configVersion="b2aee62f9f040d489a5f4ff82eb28d7f00000000">
+			<Metadata name="Catalog.Библиотеки.Attribute.Адрес" id="3d57bc1f-684f-46f7-9625-704e49bb10cf"/>
+			<Metadata name="Catalog.Библиотеки.Attribute.Телефон" id="4187d530-58fa-4918-918b-8c958a6d1dcc"/>
+			<Metadata name="Catalog.Библиотеки.Attribute.Email" id="ed181692-086a-4425-902b-89355f164acb"/>
+		</Metadata>
+		<Metadata name="Catalog.ВидыДокументовУдостоверяющихЛичность" id="0c0db783-f4a3-4ab5-988a-63268249186b" configVersion="8e6beb4f6462e049a909471cbb051ecc00000000"/>
+		<Metadata name="Catalog.Должности" id="f0478e75-bcb4-44ba-884d-5eb1712e91d0" configVersion="5b53151bb7623a4aa74a4151787d7b9600000000"/>
 		<Metadata name="Catalog.Жанры" id="596421f5-15b7-410e-a105-94e63fb7fcad" configVersion="a46550a4972df34e8e28754eca65b91900000000">
 			<Metadata name="Catalog.Жанры.Attribute.Комментарий" id="cc5c2684-86d0-4d29-b7d4-9c1c168f2dd7"/>
+		</Metadata>
+		<Metadata name="Catalog.Залы" id="fd22fc97-76a3-4050-abfe-aa9a96fe7d2f" configVersion="addd51d37df1e04da63860eabb3ade5100000000">
+			<Metadata name="Catalog.Залы.Attribute.Этаж" id="47f1ac34-81bd-41a1-8067-4f45dbf29773"/>
+			<Metadata name="Catalog.Залы.Attribute.Библиотека" id="6b17e405-3cfc-4445-a500-c842c2e41ef4"/>
+		</Metadata>
+		<Metadata name="Catalog.Издания" id="bb32fab1-5f90-42aa-aaea-a05dbef8dbe0" configVersion="1937f7a7134b5946aaaf0d6d7130ccfe00000000">
+			<Metadata name="Catalog.Издания.Attribute.КоличествоСтраниц" id="1102227f-cb4f-4802-882a-2f7eb132381f"/>
+			<Metadata name="Catalog.Издания.Attribute.Жанр" id="17a6bc5c-3d5c-45cd-9663-e9fca683cd7e"/>
+			<Metadata name="Catalog.Издания.Attribute.ISBN" id="3bef4eab-d259-4c41-a0a7-ed8e9377abd5"/>
+			<Metadata name="Catalog.Издания.TabularSection.АвторыИздания.Attribute.Автор" id="40c71ae5-20d9-4b3d-903a-5c92d86aa74e"/>
+			<Metadata name="Catalog.Издания.Attribute.Аннотация" id="488ac9ff-bcbd-414e-9813-9ad6746723fe"/>
+			<Metadata name="Catalog.Издания.Attribute.Язык" id="775dd181-8683-4780-8fbb-78a214aad890"/>
+			<Metadata name="Catalog.Издания.TabularSection.АвторыИздания.Attribute.Порядок" id="a986a79c-00a4-43aa-990f-eb2f007750ca"/>
+			<Metadata name="Catalog.Издания.Attribute.Издательство" id="be0197a1-37ac-404d-a543-0df5a4022976"/>
+			<Metadata name="Catalog.Издания.Attribute.РазделКаталога" id="c775f5e9-aafc-4932-871d-171aa21ff8ed"/>
+			<Metadata name="Catalog.Издания.Attribute.ГодИздания" id="e7ff3f7c-9fdd-497d-aba3-749d7af87687"/>
+			<Metadata name="Catalog.Издания.TabularSection.АвторыИздания" id="f904505b-0912-4d30-8871-feacd4bb883b"/>
+		</Metadata>
+		<Metadata name="Catalog.Издательства" id="829d8726-2213-4375-95b5-14aa34d10283" configVersion="5bdda94be2e32e49afc91cb3e5231b8500000000">
+			<Metadata name="Catalog.Издательства.Attribute.Город" id="3d24ef69-8059-4110-a3cc-f1f26a767f7b"/>
+			<Metadata name="Catalog.Издательства.Attribute.Страна" id="fbc77e96-aaeb-4b06-b0f9-9c7cc4fa5cdd"/>
 		</Metadata>
 		<Metadata name="Catalog.КатегорииЧитателей" id="ec1c39c7-ae3a-419f-8ca8-2c43de374963" configVersion="42fefe9339ac7c45808475f9b82b456800000000">
 			<Metadata name="Catalog.КатегорииЧитателей.Attribute.МаксимумНаРуках" id="a7014b79-f1e7-4681-8b5d-a0b7e2372b7b"/>
 			<Metadata name="Catalog.КатегорииЧитателей.Attribute.СрокВыдачиДней" id="a8306374-65cb-4cb1-bb6f-0cba2e6ab469"/>
 			<Metadata name="Catalog.КатегорииЧитателей.Attribute.ТипЧитателя" id="d4f8cc4f-7364-44c5-96cd-974759cee2e1"/>
 		</Metadata>
+		<Metadata name="Catalog.МестаХранения" id="4c9ca96d-e409-4649-8a6f-95ea7024db17" configVersion="aa7571f10ebf8f4b802b7d2a333af25200000000">
+			<Metadata name="Catalog.МестаХранения.Attribute.Зал" id="5654b42a-fec6-457b-bb4b-9c4acd63b4ff"/>
+			<Metadata name="Catalog.МестаХранения.Attribute.Стеллаж" id="a5ef5648-e65a-4963-b76b-8690b1200de5"/>
+			<Metadata name="Catalog.МестаХранения.Attribute.Полка" id="edbc110f-c2a6-479d-a46f-8fc8f79f5c99"/>
+		</Metadata>
+		<Metadata name="Catalog.ПоставщикиИзданий" id="6fc1c02f-1a7f-4cd0-aa0c-258e92ec4813" configVersion="0fac30ae09f61144af941cef8e7d66f300000000">
+			<Metadata name="Catalog.ПоставщикиИзданий.Attribute.Телефон" id="a7567cba-7bb3-46b5-9587-5d5d5d810d6e"/>
+			<Metadata name="Catalog.ПоставщикиИзданий.Attribute.ИНН" id="b0f343fc-0daa-4a0c-b410-3dc1482ad9c0"/>
+			<Metadata name="Catalog.ПоставщикиИзданий.Attribute.Адрес" id="f477c26b-11f0-4550-afae-b25955e665d9"/>
+		</Metadata>
+		<Metadata name="Catalog.ПричиныСписания" id="1283747c-ffba-437e-a0df-5c50de2a78b2" configVersion="ba09d8b77e2fcc4181c42ad569f3e79f00000000"/>
 		<Metadata name="Catalog.РазделыКаталога" id="33a2da3d-fcbf-4a14-9dd1-2b06f1c54bc0" configVersion="ca9334135e9aa3438229a9bc81bb03dd00000000"/>
-		<Metadata name="Configuration.ЛопатенковаРА7019461" id="7965774d-12a0-4686-a0f2-4095eb053a85" configVersion="d41c9b465d7874428c524ed1d9f46e8900000000"/>
+		<Metadata name="Catalog.РолиИсполнителейЗадач" id="a7be464f-ff07-4f4b-ac61-7f655d4cb283" configVersion="53355e669c6ccf4b815bbc446950729100000000"/>
+		<Metadata name="Catalog.СотрудникиБиблиотеки" id="135d3f52-4d6c-460f-a20a-3f36d5ade8ee" configVersion="d5c3de6594bdab4babda4ed2ef6ad9e900000000">
+			<Metadata name="Catalog.СотрудникиБиблиотеки.Attribute.Телефон" id="2bc9e8bf-5759-4e51-a0b4-0972bab16d67"/>
+			<Metadata name="Catalog.СотрудникиБиблиотеки.Attribute.Библиотека" id="4b141aaa-6587-40b7-a2fb-2950982c4906"/>
+			<Metadata name="Catalog.СотрудникиБиблиотеки.Attribute.Работает" id="6b01a49f-b024-4ca0-b71c-1be973b8ba49"/>
+			<Metadata name="Catalog.СотрудникиБиблиотеки.Attribute.ТабельныйНомер" id="7eea79d6-efa5-410c-93c7-4cd4b4e9ec31"/>
+			<Metadata name="Catalog.СотрудникиБиблиотеки.Attribute.ДатаПриема" id="81d3606d-e24d-4fb0-86f0-a6f4b2f5ab14"/>
+			<Metadata name="Catalog.СотрудникиБиблиотеки.Attribute.Должность" id="9a413710-89e9-46e4-8a2f-ea1bf38fbf4a"/>
+		</Metadata>
+		<Metadata name="Catalog.Читатели" id="8dbfb835-8eb6-44ab-b967-606bc563fef2" configVersion="cbfbbbd3d6e2c44e9123a9269d76da5a00000000">
+			<Metadata name="Catalog.Читатели.Attribute.Категория" id="087d9f01-095a-4e96-b81d-6c442e1363d4"/>
+			<Metadata name="Catalog.Читатели.Attribute.ДатаРегистрации" id="10f7edb7-95ee-4899-8ed5-4df46995e2c7"/>
+			<Metadata name="Catalog.Читатели.Attribute.ДатаРождения" id="64ac64d4-5a79-4095-9186-14b5e97d3d81"/>
+			<Metadata name="Catalog.Читатели.Attribute.НомерЧитательскогоБилета" id="745eea89-c5c2-4c15-a574-efd90d62a985"/>
+			<Metadata name="Catalog.Читатели.Attribute.СерияНомерДокумента" id="790eb848-0fe5-4b39-ba25-c349dc89fd9c"/>
+			<Metadata name="Catalog.Читатели.Attribute.ИмяЛичное" id="92ab60e8-c03a-4ab4-920c-69daad4133e9"/>
+			<Metadata name="Catalog.Читатели.Attribute.ТипЧитателя" id="9a95736f-8b66-4bce-9487-7be16e0b6f3a"/>
+			<Metadata name="Catalog.Читатели.Attribute.Телефон" id="9d969520-bbc9-448d-ad1d-33ba1bca43ee"/>
+			<Metadata name="Catalog.Читатели.Attribute.Email" id="9eb87dde-b9d5-4715-a6a6-9aaa34b9abf7"/>
+			<Metadata name="Catalog.Читатели.Attribute.ВидДокумента" id="a9d9d4d9-9848-4731-b186-cc49eaaa0a7f"/>
+			<Metadata name="Catalog.Читатели.Attribute.Комментарий" id="ba358b67-c7b1-4ed7-87b3-d8fa200ba7bf"/>
+			<Metadata name="Catalog.Читатели.Attribute.Отчество" id="c8dc8bdf-6bbc-421a-8e03-11c6ca097ad1"/>
+			<Metadata name="Catalog.Читатели.Attribute.Фамилия" id="f476e523-e3fe-4076-be5f-e5046bab23f8"/>
+			<Metadata name="Catalog.Читатели.Attribute.Заблокирован" id="f8abc3e0-609c-4d22-bb48-d239c28abe6b"/>
+		</Metadata>
+		<Metadata name="Catalog.ЭкземплярыИзданий" id="7617a3c0-e304-430f-aa35-f0476ce4d70f" configVersion="a4161102a8b5b24a92975c6deb14ab8900000000">
+			<Metadata name="Catalog.ЭкземплярыИзданий.Attribute.МестоХранения" id="0abe3066-9893-4a13-9292-978a2720c3bd"/>
+			<Metadata name="Catalog.ЭкземплярыИзданий.Attribute.ИнвентарныйНомер" id="2ad8f764-2e32-438b-8aa6-476ddbcd541a"/>
+			<Metadata name="Catalog.ЭкземплярыИзданий.Attribute.Издание" id="38e4d80c-a3c4-4e33-af96-5e081774cd52"/>
+			<Metadata name="Catalog.ЭкземплярыИзданий.Attribute.Штрихкод" id="390aa6cc-c318-4cb4-8251-6d30b88bbdee"/>
+			<Metadata name="Catalog.ЭкземплярыИзданий.Attribute.Библиотека" id="56fc4894-b9cb-4eea-abe7-efc36df2ea5c"/>
+			<Metadata name="Catalog.ЭкземплярыИзданий.Attribute.Статус" id="6e8fdcfa-3009-427a-9067-f3607ca482e4"/>
+			<Metadata name="Catalog.ЭкземплярыИзданий.Attribute.УчетнаяЦена" id="8b86ab0d-9766-4dd9-bbb1-4c24df337484"/>
+			<Metadata name="Catalog.ЭкземплярыИзданий.Attribute.ДатаПоступления" id="980d2f7a-5356-43e3-b448-7216ac34d287"/>
+		</Metadata>
+		<Metadata name="Configuration.ЛопатенковаРА7019461" id="7965774d-12a0-4686-a0f2-4095eb053a85" configVersion="294445341b5b4347b363a184f8611dbd00000000"/>
 		<Metadata name="Constant.МаксимумИзданийНаРуках" id="78d58104-efe0-497c-9be8-fce0917a0628" configVersion="eb25109112f19640874e27e4b090c51a00000000"/>
-		<Metadata name="Constant.ОсновнаяБиблиотека" id="a8780103-8101-4cc7-8009-50f0b32b7c16" configVersion="d43b1e9499fe014ba13ba9b3453b3fb100000000"/>
+		<Metadata name="Constant.ОсновнаяБиблиотека" id="a8780103-8101-4cc7-8009-50f0b32b7c16" configVersion="a4fca373c8d31c468183d53eb33bd92800000000"/>
 		<Metadata name="Constant.СрокВыдачиПоУмолчаниюДней" id="330645bd-5e31-4f89-bb36-177396712c6e" configVersion="63eeb3ef21c95d44b88c4896cf56751600000000"/>
 		<Metadata name="Enum.СостоянияБронирования" id="6098cb1a-1197-4962-a5f8-f8c5f901c5fd" configVersion="fe50d1f6de293e489daa4218381fea7500000000">
 			<Metadata name="Enum.СостоянияБронирования.EnumValue.Просрочено" id="55dbd5ac-84bd-42e8-9c7f-dad69043be1d"/>
@@ -33,11 +110,11 @@
 			<Metadata name="Enum.ТипыЧитателей.EnumValue.Студент" id="7a7cf1c6-e27c-4a3b-8f34-2b793182d123"/>
 		</Metadata>
 		<Metadata name="Language.Русский" id="8179c18a-4f3d-43d1-9a2d-605e7e2832f1" configVersion="a7c82e1b8769fa4d813b74fed1ff687f00000000"/>
-		<Metadata name="Subsystem.Администрирование" id="14c483e0-34b8-4baf-bfce-23bf01bbb2fc" configVersion="d96149752a32444ea8357acae97acf0a00000000"/>
-		<Metadata name="Subsystem.НСИ" id="7e1e5bd1-1c7c-434b-9e0d-fed11b181ecc" configVersion="b2f3287948c69746ab995331e6517c2200000000"/>
+		<Metadata name="Subsystem.Администрирование" id="14c483e0-34b8-4baf-bfce-23bf01bbb2fc" configVersion="08a108de4b35f64fa5f548729845bd7700000000"/>
+		<Metadata name="Subsystem.НСИ" id="7e1e5bd1-1c7c-434b-9e0d-fed11b181ecc" configVersion="b745425790c4a84c81e90410b9eb746500000000"/>
 		<Metadata name="Subsystem.НСИ.CommandInterface" id="7e1e5bd1-1c7c-434b-9e0d-fed11b181ecc.1" configVersion="e3ad7caaa92a664c987b43ce820ec2ec00000000"/>
-		<Metadata name="Subsystem.ОбслуживаниеЧитателей" id="5b280097-e4a1-4cb2-8dd0-d0773fe28900" configVersion="71990ef256ac06418ac3a004f1ef32ef00000000"/>
+		<Metadata name="Subsystem.ОбслуживаниеЧитателей" id="5b280097-e4a1-4cb2-8dd0-d0773fe28900" configVersion="7b29de97d0366a45a510a96f3f3b089c00000000"/>
 		<Metadata name="Subsystem.Отчетность" id="0fac4251-a9bf-454c-8141-b892074d5078" configVersion="333ff3a0d49fc343bf84855f0ed8fdc900000000"/>
-		<Metadata name="Subsystem.ФондИзданий" id="8dee0cb1-3865-45dc-9410-d80cc8bc2220" configVersion="79dd7950e146924cb5cd62ac17ba880800000000"/>
+		<Metadata name="Subsystem.ФондИзданий" id="8dee0cb1-3865-45dc-9410-d80cc8bc2220" configVersion="22ec7dc034715c429d2e69803d37365600000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>
