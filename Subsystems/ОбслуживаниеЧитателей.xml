@@ -24,6 +24,9 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПродлениеВыдачи</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.БронированиеИздания</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.АктУтратыИздания</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ИзданияНаРукахУЧитателей</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ОборотыКниговыдачи</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ЛимитыВыдачиПоКатегориям</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

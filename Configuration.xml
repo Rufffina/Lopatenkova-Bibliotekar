@@ -288,6 +288,12 @@
 			<Enum>СтатусыЭкземпляра</Enum>
 			<Enum>ТипыЧитателей</Enum>
 			<Enum>СостоянияБронирования</Enum>
+			<InformationRegister>ЛимитыВыдачиПоКатегориям</InformationRegister>
+			<InformationRegister>ГрафикРаботыБиблиотеки</InformationRegister>
+			<InformationRegister>УчетныеЦеныЭкземпляров</InformationRegister>
+			<AccumulationRegister>ОстаткиФонда</AccumulationRegister>
+			<AccumulationRegister>ИзданияНаРукахУЧитателей</AccumulationRegister>
+			<AccumulationRegister>ОборотыКниговыдачи</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

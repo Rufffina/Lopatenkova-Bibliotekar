@@ -23,6 +23,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Должности</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.СотрудникиБиблиотеки</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.РолиИсполнителейЗадач</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ГрафикРаботыБиблиотеки</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.УчетныеЦеныЭкземпляров</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
