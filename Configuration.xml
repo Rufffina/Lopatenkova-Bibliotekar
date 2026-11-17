@@ -258,6 +258,9 @@
 			<Constant>ОсновнаяБиблиотека</Constant>
 			<Constant>СрокВыдачиПоУмолчаниюДней</Constant>
 			<Constant>МаксимумИзданийНаРуках</Constant>
+			<Catalog>Жанры</Catalog>
+			<Catalog>РазделыКаталога</Catalog>
+			<Catalog>КатегорииЧитателей</Catalog>
 			<Enum>СтатусыЭкземпляра</Enum>
 			<Enum>ТипыЧитателей</Enum>
 			<Enum>СостоянияБронирования</Enum>

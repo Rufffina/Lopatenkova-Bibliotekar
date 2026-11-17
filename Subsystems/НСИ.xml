@@ -22,6 +22,9 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.СрокВыдачиПоУмолчаниюДней</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Constant.МаксимумИзданийНаРуках</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.ТипыЧитателей</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Жанры</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.РазделыКаталога</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.КатегорииЧитателей</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

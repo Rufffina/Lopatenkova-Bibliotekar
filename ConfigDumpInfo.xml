@@ -1,7 +1,16 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.19">
 	<ConfigVersions>
-		<Metadata name="Configuration.ЛопатенковаРА7019461" id="7965774d-12a0-4686-a0f2-4095eb053a85" configVersion="06c7ba3ac80c8644a330fed20388d20900000000"/>
+		<Metadata name="Catalog.Жанры" id="596421f5-15b7-410e-a105-94e63fb7fcad" configVersion="a46550a4972df34e8e28754eca65b91900000000">
+			<Metadata name="Catalog.Жанры.Attribute.Комментарий" id="cc5c2684-86d0-4d29-b7d4-9c1c168f2dd7"/>
+		</Metadata>
+		<Metadata name="Catalog.КатегорииЧитателей" id="ec1c39c7-ae3a-419f-8ca8-2c43de374963" configVersion="42fefe9339ac7c45808475f9b82b456800000000">
+			<Metadata name="Catalog.КатегорииЧитателей.Attribute.МаксимумНаРуках" id="a7014b79-f1e7-4681-8b5d-a0b7e2372b7b"/>
+			<Metadata name="Catalog.КатегорииЧитателей.Attribute.СрокВыдачиДней" id="a8306374-65cb-4cb1-bb6f-0cba2e6ab469"/>
+			<Metadata name="Catalog.КатегорииЧитателей.Attribute.ТипЧитателя" id="d4f8cc4f-7364-44c5-96cd-974759cee2e1"/>
+		</Metadata>
+		<Metadata name="Catalog.РазделыКаталога" id="33a2da3d-fcbf-4a14-9dd1-2b06f1c54bc0" configVersion="ca9334135e9aa3438229a9bc81bb03dd00000000"/>
+		<Metadata name="Configuration.ЛопатенковаРА7019461" id="7965774d-12a0-4686-a0f2-4095eb053a85" configVersion="d41c9b465d7874428c524ed1d9f46e8900000000"/>
 		<Metadata name="Constant.МаксимумИзданийНаРуках" id="78d58104-efe0-497c-9be8-fce0917a0628" configVersion="eb25109112f19640874e27e4b090c51a00000000"/>
 		<Metadata name="Constant.ОсновнаяБиблиотека" id="a8780103-8101-4cc7-8009-50f0b32b7c16" configVersion="d43b1e9499fe014ba13ba9b3453b3fb100000000"/>
 		<Metadata name="Constant.СрокВыдачиПоУмолчаниюДней" id="330645bd-5e31-4f89-bb36-177396712c6e" configVersion="63eeb3ef21c95d44b88c4896cf56751600000000"/>
@@ -25,10 +34,10 @@
 		</Metadata>
 		<Metadata name="Language.Русский" id="8179c18a-4f3d-43d1-9a2d-605e7e2832f1" configVersion="a7c82e1b8769fa4d813b74fed1ff687f00000000"/>
 		<Metadata name="Subsystem.Администрирование" id="14c483e0-34b8-4baf-bfce-23bf01bbb2fc" configVersion="d96149752a32444ea8357acae97acf0a00000000"/>
-		<Metadata name="Subsystem.НСИ" id="7e1e5bd1-1c7c-434b-9e0d-fed11b181ecc" configVersion="13830e5083e3464ab4aa56282d12ebcf00000000"/>
+		<Metadata name="Subsystem.НСИ" id="7e1e5bd1-1c7c-434b-9e0d-fed11b181ecc" configVersion="b2f3287948c69746ab995331e6517c2200000000"/>
 		<Metadata name="Subsystem.НСИ.CommandInterface" id="7e1e5bd1-1c7c-434b-9e0d-fed11b181ecc.1" configVersion="e3ad7caaa92a664c987b43ce820ec2ec00000000"/>
-		<Metadata name="Subsystem.ОбслуживаниеЧитателей" id="5b280097-e4a1-4cb2-8dd0-d0773fe28900" configVersion="e78de22efa7201498adb42d91c592bc700000000"/>
+		<Metadata name="Subsystem.ОбслуживаниеЧитателей" id="5b280097-e4a1-4cb2-8dd0-d0773fe28900" configVersion="71990ef256ac06418ac3a004f1ef32ef00000000"/>
 		<Metadata name="Subsystem.Отчетность" id="0fac4251-a9bf-454c-8141-b892074d5078" configVersion="333ff3a0d49fc343bf84855f0ed8fdc900000000"/>
-		<Metadata name="Subsystem.ФондИзданий" id="8dee0cb1-3865-45dc-9410-d80cc8bc2220" configVersion="68fe7837e6ab5a49ae0d689a09b7c62a00000000"/>
+		<Metadata name="Subsystem.ФондИзданий" id="8dee0cb1-3865-45dc-9410-d80cc8bc2220" configVersion="79dd7950e146924cb5cd62ac17ba880800000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

@@ -15,7 +15,10 @@
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
 			<Picture/>
-			<Content/>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Жанры</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.РазделыКаталога</xr:Item>
+			</Content>
 		</Properties>
 		<ChildObjects/>
 	</Subsystem>
