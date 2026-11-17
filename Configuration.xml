@@ -275,6 +275,16 @@
 			<Catalog>ПричиныСписания</Catalog>
 			<Catalog>ПоставщикиИзданий</Catalog>
 			<Catalog>РолиИсполнителейЗадач</Catalog>
+			<Document>РегистрацияЧитателя</Document>
+			<Document>ПоступлениеИзданий</Document>
+			<Document>ПеремещениеЭкземпляров</Document>
+			<Document>ВыдачаИздания</Document>
+			<Document>ВозвратИздания</Document>
+			<Document>ПродлениеВыдачи</Document>
+			<Document>БронированиеИздания</Document>
+			<Document>СписаниеИздания</Document>
+			<Document>АктУтратыИздания</Document>
+			<Document>ИнвентаризацияФонда</Document>
 			<Enum>СтатусыЭкземпляра</Enum>
 			<Enum>ТипыЧитателей</Enum>
 			<Enum>СостоянияБронирования</Enum>

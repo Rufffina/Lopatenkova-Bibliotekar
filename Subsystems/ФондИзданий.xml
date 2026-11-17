@@ -27,6 +27,13 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ЭкземплярыИзданий</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ПричиныСписания</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ПоставщикиИзданий</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеИзданий</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПеремещениеЭкземпляров</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВыдачаИздания</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратИздания</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.СписаниеИздания</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.АктУтратыИздания</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ИнвентаризацияФонда</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
