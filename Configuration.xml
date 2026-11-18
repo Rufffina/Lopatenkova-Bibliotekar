@@ -255,6 +255,7 @@
 			<Subsystem>ОбслуживаниеЧитателей</Subsystem>
 			<Subsystem>Отчетность</Subsystem>
 			<Subsystem>Администрирование</Subsystem>
+			<CommonModule>РаботаСОбслуживаниемЧитателей</CommonModule>
 			<Constant>ОсновнаяБиблиотека</Constant>
 			<Constant>СрокВыдачиПоУмолчаниюДней</Constant>
 			<Constant>МаксимумИзданийНаРуках</Constant>

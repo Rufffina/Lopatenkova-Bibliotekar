@@ -41,6 +41,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ЛимитыВыдачиПоКатегориям</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ГрафикРаботыБиблиотеки</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.УчетныеЦеныЭкземпляров</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.РаботаСОбслуживаниемЧитателей</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
