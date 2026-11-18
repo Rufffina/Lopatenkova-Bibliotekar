@@ -27,6 +27,10 @@
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ИзданияНаРукахУЧитателей</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ОборотыКниговыдачи</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ЛимитыВыдачиПоКатегориям</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Task.ЗадачаИсполнителяБиблиотеки</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.ВыдачаИзданияЧитателю</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.ВозвратИзданияЧитателем</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.БронированиеИзданияЧитателем</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

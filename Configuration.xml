@@ -295,6 +295,10 @@
 			<AccumulationRegister>ОстаткиФонда</AccumulationRegister>
 			<AccumulationRegister>ИзданияНаРукахУЧитателей</AccumulationRegister>
 			<AccumulationRegister>ОборотыКниговыдачи</AccumulationRegister>
+			<BusinessProcess>ВыдачаИзданияЧитателю</BusinessProcess>
+			<BusinessProcess>ВозвратИзданияЧитателем</BusinessProcess>
+			<BusinessProcess>БронированиеИзданияЧитателем</BusinessProcess>
+			<Task>ЗадачаИсполнителяБиблиотеки</Task>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

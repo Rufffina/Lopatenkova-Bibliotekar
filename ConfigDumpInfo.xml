@@ -26,6 +26,36 @@
 			<Metadata name="AccumulationRegister.ОстаткиФонда.Resource.Количество" id="8cb1830c-5c14-4bdd-bc6d-44e92b42cea6"/>
 			<Metadata name="AccumulationRegister.ОстаткиФонда.Dimension.Экземпляр" id="ba638718-2ebc-4ef8-acbe-407b2573337f"/>
 		</Metadata>
+		<Metadata name="BusinessProcess.БронированиеИзданияЧитателем" id="a42877f7-86cc-4b09-8378-c2e520ee3310" configVersion="a261dcf6035f7b408a310fcc4ab80e2300000000">
+			<Metadata name="BusinessProcess.БронированиеИзданияЧитателем.Attribute.Сотрудник" id="1e705058-c535-490c-9912-72df8a71fbad"/>
+			<Metadata name="BusinessProcess.БронированиеИзданияЧитателем.Attribute.ДействуетДо" id="5afd8c09-30a4-4893-92c2-b5b47a21afae"/>
+			<Metadata name="BusinessProcess.БронированиеИзданияЧитателем.Attribute.Издание" id="7b7d2e09-4476-4b60-9ade-556753987b96"/>
+			<Metadata name="BusinessProcess.БронированиеИзданияЧитателем.Attribute.ДокументБронирования" id="7d3f8261-45e0-4d4b-8426-545b34748cd7"/>
+			<Metadata name="BusinessProcess.БронированиеИзданияЧитателем.Attribute.Читатель" id="80e8627e-99c0-4b34-aa24-e0ba8826c2db"/>
+			<Metadata name="BusinessProcess.БронированиеИзданияЧитателем.Attribute.Комментарий" id="8bcf4064-0167-47b2-8d3c-af2946fdc117"/>
+			<Metadata name="BusinessProcess.БронированиеИзданияЧитателем.Attribute.Библиотека" id="ec6eec7e-ee9f-4f7d-9da1-d4c81fab1ec2"/>
+		</Metadata>
+		<Metadata name="BusinessProcess.БронированиеИзданияЧитателем.Flowchart" id="a42877f7-86cc-4b09-8378-c2e520ee3310.7" configVersion="3ce50b5788073047a0cbf474207fa42100000000"/>
+		<Metadata name="BusinessProcess.БронированиеИзданияЧитателем.ObjectModule" id="a42877f7-86cc-4b09-8378-c2e520ee3310.6" configVersion="9d61f8b5be50084f846113c546b0cd9200000000"/>
+		<Metadata name="BusinessProcess.ВозвратИзданияЧитателем" id="f51ee137-69e1-42f7-840e-668bbbb062e6" configVersion="83ae86c491ead64eb6e2e633b50bf62600000000">
+			<Metadata name="BusinessProcess.ВозвратИзданияЧитателем.Attribute.ДокументВыдачи" id="08a052c6-2a6d-4097-b1b1-d131e0e2da79"/>
+			<Metadata name="BusinessProcess.ВозвратИзданияЧитателем.Attribute.Читатель" id="780e09c9-7b54-4f92-8944-15e309890b92"/>
+			<Metadata name="BusinessProcess.ВозвратИзданияЧитателем.Attribute.ДокументВозврата" id="84a87f84-fe44-40d0-8448-2f1676691ccd"/>
+			<Metadata name="BusinessProcess.ВозвратИзданияЧитателем.Attribute.Библиотека" id="9cd3f629-ffac-4d6b-b0ed-acc81bf40eef"/>
+			<Metadata name="BusinessProcess.ВозвратИзданияЧитателем.Attribute.Сотрудник" id="de6e5f9d-6612-4246-8a43-45aa08359694"/>
+			<Metadata name="BusinessProcess.ВозвратИзданияЧитателем.Attribute.Комментарий" id="f48ab395-cba6-4d1e-822e-c33a6808010d"/>
+		</Metadata>
+		<Metadata name="BusinessProcess.ВозвратИзданияЧитателем.Flowchart" id="f51ee137-69e1-42f7-840e-668bbbb062e6.7" configVersion="9e7dc7b95f70104ba6f30da2fbbd223300000000"/>
+		<Metadata name="BusinessProcess.ВозвратИзданияЧитателем.ObjectModule" id="f51ee137-69e1-42f7-840e-668bbbb062e6.6" configVersion="3f4ae2172f6aea4e887df7651fafe4ed00000000"/>
+		<Metadata name="BusinessProcess.ВыдачаИзданияЧитателю" id="608d4109-99be-4d6f-bc57-13bf7e8bc472" configVersion="632952b646781f4199bface8fc4ce52a00000000">
+			<Metadata name="BusinessProcess.ВыдачаИзданияЧитателю.Attribute.Читатель" id="31abbb31-36e0-4870-85aa-b729413159ef"/>
+			<Metadata name="BusinessProcess.ВыдачаИзданияЧитателю.Attribute.ДокументВыдачи" id="34a07249-4aef-46d3-8959-98dd0023b3da"/>
+			<Metadata name="BusinessProcess.ВыдачаИзданияЧитателю.Attribute.Сотрудник" id="8630bb08-c812-4f3e-ba24-d74dcd1147ab"/>
+			<Metadata name="BusinessProcess.ВыдачаИзданияЧитателю.Attribute.Библиотека" id="af9d7ed3-79df-480f-a558-3c7736ad3fbc"/>
+			<Metadata name="BusinessProcess.ВыдачаИзданияЧитателю.Attribute.Комментарий" id="dfc454c0-ef65-48c3-bfb3-e924511f3b82"/>
+		</Metadata>
+		<Metadata name="BusinessProcess.ВыдачаИзданияЧитателю.Flowchart" id="608d4109-99be-4d6f-bc57-13bf7e8bc472.7" configVersion="881b6277734b9941af0e44531751cc8300000000"/>
+		<Metadata name="BusinessProcess.ВыдачаИзданияЧитателю.ObjectModule" id="608d4109-99be-4d6f-bc57-13bf7e8bc472.6" configVersion="616d194e0f353d4d8ced4808774c23cb00000000"/>
 		<Metadata name="Catalog.Авторы" id="523200cd-33dd-40f5-bfca-d8e0a55e64be" configVersion="9f4a282be85e764498f0d5244cead15200000000">
 			<Metadata name="Catalog.Авторы.Attribute.ГодРождения" id="f19bc4ac-8761-4603-8bc5-12928b0d4fbf"/>
 		</Metadata>
@@ -77,7 +107,8 @@
 		</Metadata>
 		<Metadata name="Catalog.ПричиныСписания" id="1283747c-ffba-437e-a0df-5c50de2a78b2" configVersion="ba09d8b77e2fcc4181c42ad569f3e79f00000000"/>
 		<Metadata name="Catalog.РазделыКаталога" id="33a2da3d-fcbf-4a14-9dd1-2b06f1c54bc0" configVersion="ca9334135e9aa3438229a9bc81bb03dd00000000"/>
-		<Metadata name="Catalog.РолиИсполнителейЗадач" id="a7be464f-ff07-4f4b-ac61-7f655d4cb283" configVersion="53355e669c6ccf4b815bbc446950729100000000"/>
+		<Metadata name="Catalog.РолиИсполнителейЗадач" id="a7be464f-ff07-4f4b-ac61-7f655d4cb283" configVersion="1b93a561da453d4e95c1cd56b3aa752c00000000"/>
+		<Metadata name="Catalog.РолиИсполнителейЗадач.Predefined" id="a7be464f-ff07-4f4b-ac61-7f655d4cb283.1c" configVersion="117927e4da54454ebee6b91b5c8c6e2500000000"/>
 		<Metadata name="Catalog.СотрудникиБиблиотеки" id="135d3f52-4d6c-460f-a20a-3f36d5ade8ee" configVersion="d5c3de6594bdab4babda4ed2ef6ad9e900000000">
 			<Metadata name="Catalog.СотрудникиБиблиотеки.Attribute.Телефон" id="2bc9e8bf-5759-4e51-a0b4-0972bab16d67"/>
 			<Metadata name="Catalog.СотрудникиБиблиотеки.Attribute.Библиотека" id="4b141aaa-6587-40b7-a2fb-2950982c4906"/>
@@ -114,7 +145,7 @@
 		</Metadata>
 		<Metadata name="CommonModule.РаботаСОбслуживаниемЧитателей" id="669d04cf-973b-47e3-8f67-428b91d8a6ac" configVersion="3c4ef5ed7586754fae8b1b73bcf8b34300000000"/>
 		<Metadata name="CommonModule.РаботаСОбслуживаниемЧитателей.Module" id="669d04cf-973b-47e3-8f67-428b91d8a6ac.0" configVersion="99070a8f555b8a428fa7d4111bcaae7e00000000"/>
-		<Metadata name="Configuration.ЛопатенковаРА7019461" id="7965774d-12a0-4686-a0f2-4095eb053a85" configVersion="d8824284879ae04c95c30400d45c118900000000"/>
+		<Metadata name="Configuration.ЛопатенковаРА7019461" id="7965774d-12a0-4686-a0f2-4095eb053a85" configVersion="7db616e1c53e154d890b6cda95e12c6800000000"/>
 		<Metadata name="Constant.МаксимумИзданийНаРуках" id="78d58104-efe0-497c-9be8-fce0917a0628" configVersion="eb25109112f19640874e27e4b090c51a00000000"/>
 		<Metadata name="Constant.ОсновнаяБиблиотека" id="a8780103-8101-4cc7-8009-50f0b32b7c16" configVersion="a4fca373c8d31c468183d53eb33bd92800000000"/>
 		<Metadata name="Constant.СрокВыдачиПоУмолчаниюДней" id="330645bd-5e31-4f89-bb36-177396712c6e" configVersion="63eeb3ef21c95d44b88c4896cf56751600000000"/>
@@ -270,11 +301,16 @@
 			<Metadata name="InformationRegister.УчетныеЦеныЭкземпляров.Resource.Цена" id="b28c0f99-82f7-4d65-ab92-00371c22320b"/>
 		</Metadata>
 		<Metadata name="Language.Русский" id="8179c18a-4f3d-43d1-9a2d-605e7e2832f1" configVersion="a7c82e1b8769fa4d813b74fed1ff687f00000000"/>
-		<Metadata name="Subsystem.Администрирование" id="14c483e0-34b8-4baf-bfce-23bf01bbb2fc" configVersion="94d63d81821fab42a6c575f67e3159a800000000"/>
+		<Metadata name="Subsystem.Администрирование" id="14c483e0-34b8-4baf-bfce-23bf01bbb2fc" configVersion="eb1d9c8e5c8f074a9f1f77131d8b697d00000000"/>
 		<Metadata name="Subsystem.НСИ" id="7e1e5bd1-1c7c-434b-9e0d-fed11b181ecc" configVersion="fa1baccee5d67e4b9ed73a956e4be3a800000000"/>
 		<Metadata name="Subsystem.НСИ.CommandInterface" id="7e1e5bd1-1c7c-434b-9e0d-fed11b181ecc.1" configVersion="e3ad7caaa92a664c987b43ce820ec2ec00000000"/>
-		<Metadata name="Subsystem.ОбслуживаниеЧитателей" id="5b280097-e4a1-4cb2-8dd0-d0773fe28900" configVersion="3c96ab4e0437cc43a149417f118c3a5c00000000"/>
+		<Metadata name="Subsystem.ОбслуживаниеЧитателей" id="5b280097-e4a1-4cb2-8dd0-d0773fe28900" configVersion="f00d13820a05334ab6498bf34373dba900000000"/>
 		<Metadata name="Subsystem.Отчетность" id="0fac4251-a9bf-454c-8141-b892074d5078" configVersion="f35c3bc97ed93c44bc8834fd74f7e14b00000000"/>
 		<Metadata name="Subsystem.ФондИзданий" id="8dee0cb1-3865-45dc-9410-d80cc8bc2220" configVersion="d4abb13914f1994d9dbaff074e45f35e00000000"/>
+		<Metadata name="Task.ЗадачаИсполнителяБиблиотеки" id="92f3c729-8dce-47f5-86f6-46c929e1d963" configVersion="987e0a7ba5db9440b8a5b6260256abd000000000">
+			<Metadata name="Task.ЗадачаИсполнителяБиблиотеки.AddressingAttribute.РольИсполнителя" id="5994c321-69fe-4507-94aa-13d0e6cfa23c"/>
+			<Metadata name="Task.ЗадачаИсполнителяБиблиотеки.Attribute.КомментарийЗадачи" id="bcf425a8-f2bf-461a-9dab-0c6b1ccc4a89"/>
+			<Metadata name="Task.ЗадачаИсполнителяБиблиотеки.Attribute.Читатель" id="c486434f-2fe0-46cd-b606-443191997db6"/>
+		</Metadata>
 	</ConfigVersions>
 </ConfigDumpInfo>
