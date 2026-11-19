@@ -255,6 +255,10 @@
 			<Subsystem>ОбслуживаниеЧитателей</Subsystem>
 			<Subsystem>Отчетность</Subsystem>
 			<Subsystem>Администрирование</Subsystem>
+			<Role>АдминистраторСистемы</Role>
+			<Role>Библиотекарь</Role>
+			<Role>ЗаведующийБиблиотекой</Role>
+			<Role>Читатель</Role>
 			<CommonModule>РаботаСОбслуживаниемЧитателей</CommonModule>
 			<Constant>ОсновнаяБиблиотека</Constant>
 			<Constant>СрокВыдачиПоУмолчаниюДней</Constant>
