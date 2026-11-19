@@ -342,6 +342,17 @@
 		</right>
 	</object>
 	<object>
+		<name>AccumulationRegister.ОстаткиФонда</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ПродлениеВыдачи.TabularSection.Экземпляры.Attribute.Экземпляр</name>
 		<right>
 			<name>Edit</name>
@@ -398,6 +409,17 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.СтатистикаКниговыдачи</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -1009,6 +1031,28 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.ИзданияНаРукахПоЧитателям</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.КарточкаЧитателя</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.РолиИсполнителейЗадач</name>
 		<right>
 			<name>Read</name>
@@ -1229,6 +1273,28 @@
 		</right>
 	</object>
 	<object>
+		<name>AccumulationRegister.ИзданияНаРукахУЧитателей</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.ПросроченныеВозвраты</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ВыдачаИздания.Attribute.Сотрудник</name>
 		<right>
 			<name>Edit</name>
@@ -1290,6 +1356,28 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.ОборотыКниговыдачи</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.ОстаткиФондаПоМестамХранения</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>

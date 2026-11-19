@@ -29,6 +29,10 @@
 				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.ВыдачаИзданияЧитателю</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.ВозвратИзданияЧитателем</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.БронированиеИзданияЧитателем</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ИзданияНаРукахПоЧитателям</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ПросроченныеВозвраты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.СтатистикаКниговыдачи</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.КарточкаЧитателя</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

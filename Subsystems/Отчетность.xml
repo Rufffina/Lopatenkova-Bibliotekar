@@ -19,6 +19,11 @@
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ОстаткиФонда</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ИзданияНаРукахУЧитателей</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ОборотыКниговыдачи</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ОстаткиФондаПоМестамХранения</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ИзданияНаРукахПоЧитателям</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ПросроченныеВозвраты</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.СтатистикаКниговыдачи</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.КарточкаЧитателя</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

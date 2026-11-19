@@ -66,6 +66,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Subsystem.Отчетность</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ПричиныСписания</name>
 		<right>
 			<name>Read</name>
@@ -242,6 +249,17 @@
 		</right>
 		<right>
 			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.СтатистикаКниговыдачи</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -721,6 +739,28 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.ИзданияНаРукахПоЧитателям</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.КарточкаЧитателя</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.РолиИсполнителейЗадач</name>
 		<right>
 			<name>Read</name>
@@ -880,6 +920,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.ПросроченныеВозвраты</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ВыдачаИздания</name>
 		<right>
 			<name>Read</name>
@@ -934,6 +985,17 @@
 		<name>AccumulationRegister.ОборотыКниговыдачи</name>
 		<right>
 			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.ОстаткиФондаПоМестамХранения</name>
+		<right>
+			<name>Use</name>
 			<value>true</value>
 		</right>
 		<right>

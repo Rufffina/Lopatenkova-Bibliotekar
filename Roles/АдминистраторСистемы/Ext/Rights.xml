@@ -995,6 +995,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.СтатистикаКниговыдачи</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.МестаХранения</name>
 		<right>
 			<name>Read</name>
@@ -2469,6 +2480,28 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.ИзданияНаРукахПоЧитателям</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.КарточкаЧитателя</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.РолиИсполнителейЗадач</name>
 		<right>
 			<name>Read</name>
@@ -2967,6 +3000,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.ПросроченныеВозвраты</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ВыдачаИздания</name>
 		<right>
 			<name>Read</name>
@@ -3097,6 +3141,17 @@
 		</right>
 		<right>
 			<name>TotalsControl</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.ОстаткиФондаПоМестамХранения</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>

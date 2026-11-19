@@ -293,6 +293,11 @@
 			<Enum>СтатусыЭкземпляра</Enum>
 			<Enum>ТипыЧитателей</Enum>
 			<Enum>СостоянияБронирования</Enum>
+			<Report>ОстаткиФондаПоМестамХранения</Report>
+			<Report>ИзданияНаРукахПоЧитателям</Report>
+			<Report>ПросроченныеВозвраты</Report>
+			<Report>СтатистикаКниговыдачи</Report>
+			<Report>КарточкаЧитателя</Report>
 			<InformationRegister>ЛимитыВыдачиПоКатегориям</InformationRegister>
 			<InformationRegister>ГрафикРаботыБиблиотеки</InformationRegister>
 			<InformationRegister>УчетныеЦеныЭкземпляров</InformationRegister>
