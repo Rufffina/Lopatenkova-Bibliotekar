@@ -298,6 +298,7 @@
 			<Report>ПросроченныеВозвраты</Report>
 			<Report>СтатистикаКниговыдачи</Report>
 			<Report>КарточкаЧитателя</Report>
+			<DataProcessor>ЗаполнениеТестовыхДанныхБиблиотеки</DataProcessor>
 			<InformationRegister>ЛимитыВыдачиПоКатегориям</InformationRegister>
 			<InformationRegister>ГрафикРаботыБиблиотеки</InformationRegister>
 			<InformationRegister>УчетныеЦеныЭкземпляров</InformationRegister>
