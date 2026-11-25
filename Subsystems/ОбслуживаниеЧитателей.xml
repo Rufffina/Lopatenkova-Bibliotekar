@@ -36,6 +36,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КонтрольПросроченныхВыдач</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.БыстроеОформлениеВыдачи</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.БыстроеОформлениеВозврата</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.АктуализацияБронирований</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

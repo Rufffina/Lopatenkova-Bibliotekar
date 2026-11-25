@@ -147,10 +147,14 @@
 		</Metadata>
 		<Metadata name="CommonModule.РаботаСОбслуживаниемЧитателей" id="669d04cf-973b-47e3-8f67-428b91d8a6ac" configVersion="cf2daa93d37c014abd751c2baa32f8e300000000"/>
 		<Metadata name="CommonModule.РаботаСОбслуживаниемЧитателей.Module" id="669d04cf-973b-47e3-8f67-428b91d8a6ac.0" configVersion="4b3b6cb3ed6f5f4f919664094103624f00000000"/>
-		<Metadata name="Configuration.ЛопатенковаРА7019461" id="7965774d-12a0-4686-a0f2-4095eb053a85" configVersion="f93d72e508727f4c9a64dc3f7c5be7fb00000000"/>
+		<Metadata name="Configuration.ЛопатенковаРА7019461" id="7965774d-12a0-4686-a0f2-4095eb053a85" configVersion="ced5f13805ff5c4990b59fc724e638fa00000000"/>
 		<Metadata name="Constant.МаксимумИзданийНаРуках" id="78d58104-efe0-497c-9be8-fce0917a0628" configVersion="f29fcc9d3456fd4882f1d1b997491de400000000"/>
 		<Metadata name="Constant.ОсновнаяБиблиотека" id="a8780103-8101-4cc7-8009-50f0b32b7c16" configVersion="a80bf3b938bab140bd5862b771fd782d00000000"/>
 		<Metadata name="Constant.СрокВыдачиПоУмолчаниюДней" id="330645bd-5e31-4f89-bb36-177396712c6e" configVersion="1e7717d8cbb177459aec3adccbe10c6a00000000"/>
+		<Metadata name="DataProcessor.АктуализацияБронирований" id="d2c819f4-6821-4a2e-abf2-56ce0ec663ed" configVersion="d01ef50298f9cb44a4a96b37f09d4c5800000000"/>
+		<Metadata name="DataProcessor.АктуализацияБронирований.Form.Форма" id="241cc88c-d94a-4875-9cf9-3e5063ac9d78" configVersion="8e93bd99c47cad4da421620807eb559500000000"/>
+		<Metadata name="DataProcessor.АктуализацияБронирований.Form.Форма.Form" id="241cc88c-d94a-4875-9cf9-3e5063ac9d78.0" configVersion="6e992991f444aa43968dfbf33121c45100000000"/>
+		<Metadata name="DataProcessor.АктуализацияБронирований.ObjectModule" id="d2c819f4-6821-4a2e-abf2-56ce0ec663ed.0" configVersion="93723173569c2d4ca35e79e5f687545d00000000"/>
 		<Metadata name="DataProcessor.БыстроеОформлениеВозврата" id="682d82b5-53bd-411d-bec5-cefa8c843cce" configVersion="4a0d4278c20de04984119075d04b20f500000000"/>
 		<Metadata name="DataProcessor.БыстроеОформлениеВозврата.Form.Форма" id="b19b27cb-e015-4c15-aab6-63c9ec8b86f9" configVersion="c9c95016bef0a44fa6d263da0c2a677a00000000"/>
 		<Metadata name="DataProcessor.БыстроеОформлениеВозврата.Form.Форма.Form" id="b19b27cb-e015-4c15-aab6-63c9ec8b86f9.0" configVersion="aa3b94ed4469114b946096e2e310683d00000000"/>
@@ -335,18 +339,18 @@
 		<Metadata name="Report.СтатистикаКниговыдачи" id="3b92e4a9-d9d7-4ca3-abff-07ae86105686" configVersion="1e455b9f0882354cb446259f8e8d540f00000000"/>
 		<Metadata name="Report.СтатистикаКниговыдачи.Template.ОсновнаяСхемаКомпоновкиДанных" id="efbb2716-720b-4156-bdaa-b93abe37a5e6" configVersion="237e5a8afeab8441a405a335d36eda0800000000"/>
 		<Metadata name="Report.СтатистикаКниговыдачи.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="efbb2716-720b-4156-bdaa-b93abe37a5e6.0" configVersion="3e2b8bc4011b2b41860a7374309f09d000000000"/>
-		<Metadata name="Role.АдминистраторСистемы" id="e5db5f17-d1cd-43e9-9636-39d01c75e7da" configVersion="c876406cb76f594eae082ed56b26098200000000"/>
-		<Metadata name="Role.АдминистраторСистемы.Rights" id="e5db5f17-d1cd-43e9-9636-39d01c75e7da.0" configVersion="dd87d3890137a24587322b1d220dec9e00000000"/>
-		<Metadata name="Role.Библиотекарь" id="77ccec0e-0263-4eb7-83a0-bcbc672fda55" configVersion="41405f3e68a0cc448ea385df55714a1100000000"/>
-		<Metadata name="Role.Библиотекарь.Rights" id="77ccec0e-0263-4eb7-83a0-bcbc672fda55.0" configVersion="fc57f508c0a9dd4693bf48bd3d6cde3100000000"/>
-		<Metadata name="Role.ЗаведующийБиблиотекой" id="235b6e28-db0f-49c1-a9a6-2c56de7da63e" configVersion="f6861a55f7a2734f808004bd1bfa92ee00000000"/>
-		<Metadata name="Role.ЗаведующийБиблиотекой.Rights" id="235b6e28-db0f-49c1-a9a6-2c56de7da63e.0" configVersion="21b7a03abaaf0e45938b32994b2fa30b00000000"/>
+		<Metadata name="Role.АдминистраторСистемы" id="e5db5f17-d1cd-43e9-9636-39d01c75e7da" configVersion="a9cbd34f6aab7444ad731247aec95bca00000000"/>
+		<Metadata name="Role.АдминистраторСистемы.Rights" id="e5db5f17-d1cd-43e9-9636-39d01c75e7da.0" configVersion="ca67170aa4834848b4109361b0dbb27d00000000"/>
+		<Metadata name="Role.Библиотекарь" id="77ccec0e-0263-4eb7-83a0-bcbc672fda55" configVersion="9ca1d21f870d8e41a5dff073f4d0d8a800000000"/>
+		<Metadata name="Role.Библиотекарь.Rights" id="77ccec0e-0263-4eb7-83a0-bcbc672fda55.0" configVersion="692a8c12d650df459e3b13516fe43e0e00000000"/>
+		<Metadata name="Role.ЗаведующийБиблиотекой" id="235b6e28-db0f-49c1-a9a6-2c56de7da63e" configVersion="78c73493ac6ca84d812785df15d3b01a00000000"/>
+		<Metadata name="Role.ЗаведующийБиблиотекой.Rights" id="235b6e28-db0f-49c1-a9a6-2c56de7da63e.0" configVersion="cbb414c973bc2443863ae58bfe13a60d00000000"/>
 		<Metadata name="Role.Читатель" id="a8d14953-4b5f-4d21-9596-9fa7a5129018" configVersion="0d6678572d15854b8b083f38302bf19c00000000"/>
 		<Metadata name="Role.Читатель.Rights" id="a8d14953-4b5f-4d21-9596-9fa7a5129018.0" configVersion="aa8672307d02ed41bab6f68e26fbd39800000000"/>
 		<Metadata name="Subsystem.Администрирование" id="14c483e0-34b8-4baf-bfce-23bf01bbb2fc" configVersion="e1a75309ae20024aaab71f67502ee96500000000"/>
 		<Metadata name="Subsystem.Администрирование.CommandInterface" id="14c483e0-34b8-4baf-bfce-23bf01bbb2fc.1" configVersion="5634b29e1590324890ccb9f05fae4a2400000000"/>
 		<Metadata name="Subsystem.НСИ" id="7e1e5bd1-1c7c-434b-9e0d-fed11b181ecc" configVersion="3cd557d921f32346beafa3fb04269fe400000000"/>
-		<Metadata name="Subsystem.ОбслуживаниеЧитателей" id="5b280097-e4a1-4cb2-8dd0-d0773fe28900" configVersion="d5bba1cdb947044a85f863bebc65cc2900000000"/>
+		<Metadata name="Subsystem.ОбслуживаниеЧитателей" id="5b280097-e4a1-4cb2-8dd0-d0773fe28900" configVersion="ffdcf91c836e13449a5abd3b172d248000000000"/>
 		<Metadata name="Subsystem.ОбслуживаниеЧитателей.CommandInterface" id="5b280097-e4a1-4cb2-8dd0-d0773fe28900.1" configVersion="cba33b8745ef0248910ea11417ce9d5a00000000"/>
 		<Metadata name="Subsystem.Отчетность" id="0fac4251-a9bf-454c-8141-b892074d5078" configVersion="e5a275155477f349ae6973a568de25c600000000"/>
 		<Metadata name="Subsystem.ФондИзданий" id="8dee0cb1-3865-45dc-9410-d80cc8bc2220" configVersion="9adc408bee983f44929914c632594bc400000000"/>
