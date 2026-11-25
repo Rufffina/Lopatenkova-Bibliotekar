@@ -301,6 +301,7 @@
 			<DataProcessor>ЗаполнениеТестовыхДанныхБиблиотеки</DataProcessor>
 			<DataProcessor>КонтрольПросроченныхВыдач</DataProcessor>
 			<DataProcessor>БыстроеОформлениеВыдачи</DataProcessor>
+			<DataProcessor>БыстроеОформлениеВозврата</DataProcessor>
 			<InformationRegister>ЛимитыВыдачиПоКатегориям</InformationRegister>
 			<InformationRegister>ГрафикРаботыБиблиотеки</InformationRegister>
 			<InformationRegister>УчетныеЦеныЭкземпляров</InformationRegister>

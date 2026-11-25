@@ -35,6 +35,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Report.КарточкаЧитателя</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КонтрольПросроченныхВыдач</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.БыстроеОформлениеВыдачи</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.БыстроеОформлениеВозврата</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
