@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+			<Events>
+				<Event name="OnChange">ДатаПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="Читатель" id="7">
+			<DataPath>Объект.Читатель</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ЧитательКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ЧитательРасширеннаяПодсказка" id="9"/>
+			<Events>
+				<Event name="OnChange">ЧитательПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="Библиотека" id="10">
+			<DataPath>Объект.Библиотека</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="БиблиотекаКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="БиблиотекаРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Сотрудник" id="13">
+			<DataPath>Объект.Сотрудник</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СотрудникКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="ПлановаяДатаВозврата" id="16">
+			<DataPath>Объект.ПлановаяДатаВозврата</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПлановаяДатаВозвратаКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ПлановаяДатаВозвратаРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="Комментарий" id="19">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<Table name="Экземпляры" id="22">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Экземпляры</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЭкземплярыКонтекстноеМеню" id="23"/>
+			<AutoCommandBar name="ЭкземплярыКоманднаяПанель" id="24"/>
+			<ExtendedTooltip name="ЭкземплярыРасширеннаяПодсказка" id="25"/>
+			<SearchStringAddition name="ЭкземплярыСтрокаПоиска" id="26">
+				<AdditionSource>
+					<Item>Экземпляры</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЭкземплярыСтрокаПоискаКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="ЭкземплярыСтрокаПоискаРасширеннаяПодсказка" id="28"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЭкземплярыСостояниеПросмотра" id="29">
+				<AdditionSource>
+					<Item>Экземпляры</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЭкземплярыСостояниеПросмотраКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="ЭкземплярыСостояниеПросмотраРасширеннаяПодсказка" id="31"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЭкземплярыУправлениеПоиском" id="32">
+				<AdditionSource>
+					<Item>Экземпляры</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЭкземплярыУправлениеПоискомКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="ЭкземплярыУправлениеПоискомРасширеннаяПодсказка" id="34"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ЭкземплярыНомерСтроки" id="35">
+					<DataPath>Объект.Экземпляры.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЭкземплярыНомерСтрокиКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ЭкземплярыНомерСтрокиРасширеннаяПодсказка" id="37"/>
+				</LabelField>
+				<InputField name="ЭкземплярыЭкземпляр" id="38">
+					<DataPath>Объект.Экземпляры.Экземпляр</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ЭкземплярыЭкземплярКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ЭкземплярыЭкземплярРасширеннаяПодсказка" id="40"/>
+					<Events>
+						<Event name="OnChange">ЭкземплярыЭкземплярПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ЭкземплярыИздание" id="41">
+					<DataPath>Объект.Экземпляры.Издание</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ЭкземплярыИзданиеКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ЭкземплярыИзданиеРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="ЭкземплярыСрокВозврата" id="44">
+					<DataPath>Объект.Экземпляры.СрокВозврата</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ЭкземплярыСрокВозвратаКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ЭкземплярыСрокВозвратаРасширеннаяПодсказка" id="46"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ВыдачаИздания</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

@@ -195,7 +195,7 @@
 			<Metadata name="Document.БронированиеИздания.Attribute.ДействуетДо" id="fb781382-9bf0-47b2-b953-4c4dd8cbcb6f"/>
 		</Metadata>
 		<Metadata name="Document.БронированиеИздания.ObjectModule" id="f7118a1c-4adc-4d56-ac78-7355cc735806.0" configVersion="835f9cb604615a468c721ff8ad49006600000000"/>
-		<Metadata name="Document.ВозвратИздания" id="5b1d8c7e-2368-4118-8578-96e88652cb4f" configVersion="9bbf61d3cdd27c4cac676f41ea3e1e9d00000000">
+		<Metadata name="Document.ВозвратИздания" id="5b1d8c7e-2368-4118-8578-96e88652cb4f" configVersion="0499772365c64343b571bc8eaab5dc6f00000000">
 			<Metadata name="Document.ВозвратИздания.TabularSection.Экземпляры.Attribute.МестоХранения" id="13379603-2be4-4f66-9dee-9cffd1db4391"/>
 			<Metadata name="Document.ВозвратИздания.Attribute.Комментарий" id="34d3478e-a228-4829-a463-7192d51adee5"/>
 			<Metadata name="Document.ВозвратИздания.Attribute.Читатель" id="35c7492b-3389-4997-bd2b-225dbec05f36"/>
@@ -207,8 +207,10 @@
 			<Metadata name="Document.ВозвратИздания.TabularSection.Экземпляры" id="b93733ec-4ecb-43b4-94e5-f8e8c1dc26f0"/>
 			<Metadata name="Document.ВозвратИздания.TabularSection.Экземпляры.Attribute.СостояниеПриВозврате" id="d6c361dd-3eb4-4251-8161-cd0b11c61851"/>
 		</Metadata>
+		<Metadata name="Document.ВозвратИздания.Form.ФормаДокумента" id="7d6ed677-695a-45b6-a856-00eb68ab9b47" configVersion="0649ee0763f56140bbe874c3958c702500000000"/>
+		<Metadata name="Document.ВозвратИздания.Form.ФормаДокумента.Form" id="7d6ed677-695a-45b6-a856-00eb68ab9b47.0" configVersion="e5a645bdbc6e92469a0e6a609b0183eb00000000"/>
 		<Metadata name="Document.ВозвратИздания.ObjectModule" id="5b1d8c7e-2368-4118-8578-96e88652cb4f.0" configVersion="16d8ffcc17ad2b499c6511fc68435d1f00000000"/>
-		<Metadata name="Document.ВыдачаИздания" id="d73f117e-32f3-41e5-9960-14a5795b0cd2" configVersion="09dc93d1989ffe46b19ea2e85fdda5af00000000">
+		<Metadata name="Document.ВыдачаИздания" id="d73f117e-32f3-41e5-9960-14a5795b0cd2" configVersion="426639b61052e04ebb682f6e83ce662100000000">
 			<Metadata name="Document.ВыдачаИздания.TabularSection.Экземпляры" id="1995f503-c932-40ec-bac3-3afc3f5c65d9"/>
 			<Metadata name="Document.ВыдачаИздания.TabularSection.Экземпляры.Attribute.СрокВозврата" id="5d236d5c-7387-4b8c-8d29-f2f44028fd3f"/>
 			<Metadata name="Document.ВыдачаИздания.TabularSection.Экземпляры.Attribute.Издание" id="7b2ad28b-900c-4d87-9b27-e9c3ec487de4"/>
@@ -219,6 +221,8 @@
 			<Metadata name="Document.ВыдачаИздания.Attribute.Сотрудник" id="d180a987-3803-47ca-abdb-2595e9f426ea"/>
 			<Metadata name="Document.ВыдачаИздания.Attribute.Читатель" id="e267cf01-ad72-4617-9abd-1f5e75cf667e"/>
 		</Metadata>
+		<Metadata name="Document.ВыдачаИздания.Form.ФормаДокумента" id="8f6e0c32-57a6-4c0c-baf8-1f36562ac3ed" configVersion="a674e0189aaeaa4cb69cd72c4b79f69a00000000"/>
+		<Metadata name="Document.ВыдачаИздания.Form.ФормаДокумента.Form" id="8f6e0c32-57a6-4c0c-baf8-1f36562ac3ed.0" configVersion="d1a30ce62514d342b0efa3d7de5bea5500000000"/>
 		<Metadata name="Document.ВыдачаИздания.ObjectModule" id="d73f117e-32f3-41e5-9960-14a5795b0cd2.0" configVersion="2ed69753e975e944b01e215a5f1182bc00000000"/>
 		<Metadata name="Document.ИнвентаризацияФонда" id="1d7e6bed-ae72-4e71-802e-9062c954ae13" configVersion="9bca5c4d2cc7ab4f87390754ae3a828d00000000">
 			<Metadata name="Document.ИнвентаризацияФонда.Attribute.Библиотека" id="0b8aa1b9-6054-4693-81df-67aed3bae73d"/>
