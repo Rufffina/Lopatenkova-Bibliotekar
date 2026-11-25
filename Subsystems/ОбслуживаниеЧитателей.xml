@@ -34,6 +34,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Report.СтатистикаКниговыдачи</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.КарточкаЧитателя</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КонтрольПросроченныхВыдач</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.БыстроеОформлениеВыдачи</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

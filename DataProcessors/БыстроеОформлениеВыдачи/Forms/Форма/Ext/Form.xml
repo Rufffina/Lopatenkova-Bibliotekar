@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Читатель" id="1">
+			<DataPath>Читатель</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ЧитательКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ЧитательРасширеннаяПодсказка" id="3"/>
+			<Events>
+				<Event name="OnChange">ЧитательПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="ИнвентарныйНомер" id="4">
+			<DataPath>ИнвентарныйНомер</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ИнвентарныйНомерКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ИнвентарныйНомерРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<Button name="ПодобратьЭкземпляр" id="26">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПодобратьЭкземпляр</CommandName>
+			<ExtendedTooltip name="ПодобратьЭкземплярРасширеннаяПодсказка" id="27"/>
+		</Button>
+		<InputField name="Сотрудник" id="7">
+			<DataPath>Сотрудник</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СотрудникКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Экземпляр" id="10">
+			<DataPath>Экземпляр</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ЭкземплярКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ЭкземплярРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Издание" id="13">
+			<DataPath>Издание</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ИзданиеКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ИзданиеРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="Библиотека" id="16">
+			<DataPath>Библиотека</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="БиблиотекаКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="БиблиотекаРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="ПлановаяДатаВозврата" id="19">
+			<DataPath>ПлановаяДатаВозврата</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПлановаяДатаВозвратаКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="ПлановаяДатаВозвратаРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<Button name="НайтиЭкземпляр" id="22">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.НайтиЭкземпляр</CommandName>
+			<ExtendedTooltip name="НайтиЭкземплярРасширеннаяПодсказка" id="23"/>
+		</Button>
+		<Button name="ОформитьВыдачу" id="24">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ОформитьВыдачу</CommandName>
+			<ExtendedTooltip name="ОформитьВыдачуРасширеннаяПодсказка" id="25"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.БыстроеОформлениеВыдачи</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Читатель" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Читатель</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Читатели</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИнвентарныйНомер" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Инвентарный номер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>30</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Экземпляр" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Экземпляр</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ЭкземплярыИзданий</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Издание" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Издание</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Издания</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Библиотека" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Библиотека</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Библиотеки</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПлановаяДатаВозврата" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Плановая дата возврата</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Сотрудник" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сотрудник</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.СотрудникиБиблиотеки</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="НайтиЭкземпляр" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Найти экземпляр</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Найти экземпляр</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НайтиЭкземпляр</Action>
+		</Command>
+		<Command name="ОформитьВыдачу" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оформить выдачу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оформить выдачу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОформитьВыдачу</Action>
+		</Command>
+		<Command name="ПодобратьЭкземпляр" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подобрать экземпляр</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подобрать экземпляр</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодобратьЭкземпляр</Action>
+		</Command>
+	</Commands>
+</Form>
