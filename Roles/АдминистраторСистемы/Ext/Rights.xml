@@ -822,6 +822,17 @@
 		</right>
 	</object>
 	<object>
+		<name>DataProcessor.КонтрольПросроченныхВыдач</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>AccumulationRegister.ОстаткиФонда</name>
 		<right>
 			<name>Read</name>

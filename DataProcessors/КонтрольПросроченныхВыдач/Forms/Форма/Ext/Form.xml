@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Библиотека" id="17">
+			<DataPath>Библиотека</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="БиблиотекаКонтекстноеМеню" id="18"/>
+			<ExtendedTooltip name="БиблиотекаРасширеннаяПодсказка" id="19"/>
+		</InputField>
+		<InputField name="ДатаКонтроля" id="14">
+			<DataPath>ДатаКонтроля</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаКонтроляКонтекстноеМеню" id="15"/>
+			<ExtendedTooltip name="ДатаКонтроляРасширеннаяПодсказка" id="16"/>
+		</InputField>
+		<Button name="ЗаполнитьСписок" id="38">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ЗаполнитьСписок</CommandName>
+			<ExtendedTooltip name="ЗаполнитьСписокРасширеннаяПодсказка" id="39"/>
+		</Button>
+		<Button name="ОткрытьВыдачу" id="40">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ОткрытьВыдачу</CommandName>
+			<ExtendedTooltip name="ОткрытьВыдачуРасширеннаяПодсказка" id="41"/>
+		</Button>
+		<Button name="ОформитьПродление" id="42">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ОформитьПродление</CommandName>
+			<ExtendedTooltip name="ОформитьПродлениеРасширеннаяПодсказка" id="43"/>
+		</Button>
+		<Table name="Просроченные" id="44">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Просроченные</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПросроченныеКонтекстноеМеню" id="45"/>
+			<AutoCommandBar name="ПросроченныеКоманднаяПанель" id="46"/>
+			<ExtendedTooltip name="ПросроченныеРасширеннаяПодсказка" id="47"/>
+			<SearchStringAddition name="ПросроченныеСтрокаПоиска" id="48">
+				<AdditionSource>
+					<Item>Просроченные</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПросроченныеСтрокаПоискаКонтекстноеМеню" id="49"/>
+				<ExtendedTooltip name="ПросроченныеСтрокаПоискаРасширеннаяПодсказка" id="50"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПросроченныеСостояниеПросмотра" id="51">
+				<AdditionSource>
+					<Item>Просроченные</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПросроченныеСостояниеПросмотраКонтекстноеМеню" id="52"/>
+				<ExtendedTooltip name="ПросроченныеСостояниеПросмотраРасширеннаяПодсказка" id="53"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПросроченныеУправлениеПоиском" id="54">
+				<AdditionSource>
+					<Item>Просроченные</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПросроченныеУправлениеПоискомКонтекстноеМеню" id="55"/>
+				<ExtendedTooltip name="ПросроченныеУправлениеПоискомРасширеннаяПодсказка" id="56"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ПросроченныеЧитатель" id="57">
+					<DataPath>Просроченные.Читатель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПросроченныеЧитательКонтекстноеМеню" id="58"/>
+					<ExtendedTooltip name="ПросроченныеЧитательРасширеннаяПодсказка" id="59"/>
+				</InputField>
+				<InputField name="ПросроченныеЭкземпляр" id="60">
+					<DataPath>Просроченные.Экземпляр</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПросроченныеЭкземплярКонтекстноеМеню" id="61"/>
+					<ExtendedTooltip name="ПросроченныеЭкземплярРасширеннаяПодсказка" id="62"/>
+				</InputField>
+				<InputField name="ПросроченныеИздание" id="63">
+					<DataPath>Просроченные.Издание</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПросроченныеИзданиеКонтекстноеМеню" id="64"/>
+					<ExtendedTooltip name="ПросроченныеИзданиеРасширеннаяПодсказка" id="65"/>
+				</InputField>
+				<InputField name="ПросроченныеПлановаяДатаВозврата" id="66">
+					<DataPath>Просроченные.ПлановаяДатаВозврата</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПросроченныеПлановаяДатаВозвратаКонтекстноеМеню" id="67"/>
+					<ExtendedTooltip name="ПросроченныеПлановаяДатаВозвратаРасширеннаяПодсказка" id="68"/>
+				</InputField>
+				<InputField name="ПросроченныеКоличествоДнейПросрочки" id="69">
+					<DataPath>Просроченные.КоличествоДнейПросрочки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПросроченныеКоличествоДнейПросрочкиКонтекстноеМеню" id="70"/>
+					<ExtendedTooltip name="ПросроченныеКоличествоДнейПросрочкиРасширеннаяПодсказка" id="71"/>
+				</InputField>
+				<InputField name="ПросроченныеДокументВыдачи" id="72">
+					<DataPath>Просроченные.ДокументВыдачи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПросроченныеДокументВыдачиКонтекстноеМеню" id="73"/>
+					<ExtendedTooltip name="ПросроченныеДокументВыдачиРасширеннаяПодсказка" id="74"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.КонтрольПросроченныхВыдач</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ДатаКонтроля" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата контроля</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Библиотека" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Библиотека</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Библиотеки</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Просроченные" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Просроченные</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Читатель" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Читатель</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Читатели</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Экземпляр" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Экземпляр</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ЭкземплярыИзданий</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Издание" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Издание</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Издания</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПлановаяДатаВозврата" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Плановая дата возврата</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="КоличествоДнейПросрочки" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество дней просрочки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>5</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДокументВыдачи" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ выдачи</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:DocumentRef.ВыдачаИздания</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьСписок" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить список</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить список</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьСписок</Action>
+		</Command>
+		<Command name="ОткрытьВыдачу" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть выдачу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть выдачу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьВыдачу</Action>
+		</Command>
+		<Command name="ОформитьПродление" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оформить продление</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оформить продление</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОформитьПродление</Action>
+		</Command>
+	</Commands>
+</Form>
