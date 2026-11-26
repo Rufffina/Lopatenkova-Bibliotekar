@@ -183,7 +183,9 @@
 				</xr:StandardAttribute>
 			</StandardAttributes>
 			<Characteristics/>
-			<BasedOn/>
+			<BasedOn>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.БронированиеИздания</xr:Item>
+			</BasedOn>
 			<InputByString>
 				<xr:Field>Document.ВыдачаИздания.StandardAttribute.Number</xr:Field>
 			</InputByString>
@@ -567,6 +569,7 @@
 					</Attribute>
 				</ChildObjects>
 			</TabularSection>
+			<Template>КвитанцияВыдачи</Template>
 		</ChildObjects>
 	</Document>
 </MetaDataObject>
