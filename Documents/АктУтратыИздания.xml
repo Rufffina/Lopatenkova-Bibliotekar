@@ -469,6 +469,7 @@
 					</Attribute>
 				</ChildObjects>
 			</TabularSection>
+			<Template>АктУтраты</Template>
 		</ChildObjects>
 	</Document>
 </MetaDataObject>
