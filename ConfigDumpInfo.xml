@@ -275,7 +275,7 @@
 		<Metadata name="Document.ПоступлениеИзданий.ObjectModule" id="1c94be4a-88fc-425b-a9ce-3d1817ee2a5f.0" configVersion="1d3c8dfc89d0e94895bfae2e22cc44a500000000"/>
 		<Metadata name="Document.ПоступлениеИзданий.Template.НакладнаяПоступления" id="49de1dea-7b46-42b5-919e-41c980efa49c" configVersion="c3f5515d304c364a82da69219b9adc0900000000"/>
 		<Metadata name="Document.ПоступлениеИзданий.Template.НакладнаяПоступления.Template" id="49de1dea-7b46-42b5-919e-41c980efa49c.0" configVersion="6ccb032eca4be54d8028568dd5733d2600000000"/>
-		<Metadata name="Document.ПродлениеВыдачи" id="f56e324a-41d9-4e93-a6a0-0b8f5843200e" configVersion="b756c71d5eae9e41bfecda8c3b545d2f00000000">
+		<Metadata name="Document.ПродлениеВыдачи" id="f56e324a-41d9-4e93-a6a0-0b8f5843200e" configVersion="1653e3a54ba3d8418bfdb7b85938077a00000000">
 			<Metadata name="Document.ПродлениеВыдачи.TabularSection.Экземпляры.Attribute.НоваяДатаВозврата" id="0aea07e1-cf66-4ae5-94fb-60ac1e0eba9f"/>
 			<Metadata name="Document.ПродлениеВыдачи.TabularSection.Экземпляры.Attribute.Экземпляр" id="334bb247-c3f1-4d09-a4d2-f7d490a04d7e"/>
 			<Metadata name="Document.ПродлениеВыдачи.Attribute.Сотрудник" id="403647f6-eb37-4129-8d3b-a0169194651b"/>
@@ -286,9 +286,11 @@
 			<Metadata name="Document.ПродлениеВыдачи.Attribute.ДокументВыдачи" id="aaaf452b-ab36-4811-acda-9ff9ce2018e2"/>
 			<Metadata name="Document.ПродлениеВыдачи.Attribute.Комментарий" id="eeceb340-972c-4e54-8867-0aab2090e202"/>
 		</Metadata>
-		<Metadata name="Document.ПродлениеВыдачи.Form.ФормаДокумента" id="ed0ac151-10fa-4d04-bf3a-da68899ccd0c" configVersion="73d9abb9cdc62a478dbeb7bf37e8d79500000000"/>
-		<Metadata name="Document.ПродлениеВыдачи.Form.ФормаДокумента.Form" id="ed0ac151-10fa-4d04-bf3a-da68899ccd0c.0" configVersion="7fe0b6673f910849839d702183c084b000000000"/>
+		<Metadata name="Document.ПродлениеВыдачи.Form.ФормаДокумента" id="ed0ac151-10fa-4d04-bf3a-da68899ccd0c" configVersion="c4c7fff28e238a47b34092da4a6b04c200000000"/>
+		<Metadata name="Document.ПродлениеВыдачи.Form.ФормаДокумента.Form" id="ed0ac151-10fa-4d04-bf3a-da68899ccd0c.0" configVersion="8a20447c29de35498992fa31ebd9254b00000000"/>
 		<Metadata name="Document.ПродлениеВыдачи.ObjectModule" id="f56e324a-41d9-4e93-a6a0-0b8f5843200e.0" configVersion="dbb1956bd8c7f74bbedfba5384bd207e00000000"/>
+		<Metadata name="Document.ПродлениеВыдачи.Template.КвитанцияПродления" id="ab78e62a-bfb1-40b7-87f9-c381e7d585f9" configVersion="661fe0ad3cb2fa4b9e6cbce4326f490800000000"/>
+		<Metadata name="Document.ПродлениеВыдачи.Template.КвитанцияПродления.Template" id="ab78e62a-bfb1-40b7-87f9-c381e7d585f9.0" configVersion="ba169a3a35e9484db49187be83d2f09b00000000"/>
 		<Metadata name="Document.РегистрацияЧитателя" id="a7d175a6-ac9b-4ab0-89df-dc826d8eb59b" configVersion="6b01f390f4c85b49baa114aa74fb3cf600000000">
 			<Metadata name="Document.РегистрацияЧитателя.Attribute.Сотрудник" id="2782ed43-218e-49f2-b80e-d6f620ceb630"/>
 			<Metadata name="Document.РегистрацияЧитателя.Attribute.НомерЧитательскогоБилета" id="51fe38f4-b1dc-4d52-b2c6-0eb0648ebbed"/>
