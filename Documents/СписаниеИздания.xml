@@ -420,6 +420,7 @@
 					</Attribute>
 				</ChildObjects>
 			</TabularSection>
+			<Template>АктСписания</Template>
 		</ChildObjects>
 	</Document>
 </MetaDataObject>
