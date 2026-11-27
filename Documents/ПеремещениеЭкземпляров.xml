@@ -339,6 +339,7 @@
 					</Attribute>
 				</ChildObjects>
 			</TabularSection>
+			<Template>АктПеремещения</Template>
 		</ChildObjects>
 	</Document>
 </MetaDataObject>

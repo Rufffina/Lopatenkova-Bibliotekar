@@ -248,7 +248,7 @@
 			<Metadata name="Document.ИнвентаризацияФонда.TabularSection.Состав" id="e1eafc39-5d21-42c6-818d-2aa518d17234"/>
 		</Metadata>
 		<Metadata name="Document.ИнвентаризацияФонда.ObjectModule" id="1d7e6bed-ae72-4e71-802e-9062c954ae13.0" configVersion="b9c2ce3bbe04274b88dd117c52f49d4b00000000"/>
-		<Metadata name="Document.ПеремещениеЭкземпляров" id="c191ba97-1e27-4feb-9d99-cccb8d9bccb5" configVersion="b03cade254a5934ab155cecd81ee783c00000000">
+		<Metadata name="Document.ПеремещениеЭкземпляров" id="c191ba97-1e27-4feb-9d99-cccb8d9bccb5" configVersion="30682fa58c47d94eaca6c9a7710601ff00000000">
 			<Metadata name="Document.ПеремещениеЭкземпляров.Attribute.Сотрудник" id="0224c6c0-c027-4e68-bc4a-c7379a3dcedf"/>
 			<Metadata name="Document.ПеремещениеЭкземпляров.TabularSection.Состав" id="0b60a35b-1409-4426-ab43-1572dffe3994"/>
 			<Metadata name="Document.ПеремещениеЭкземпляров.TabularSection.Состав.Attribute.МестоОтправитель" id="30ccbec9-2cdb-4c4c-8837-9220fecc021d"/>
@@ -257,9 +257,11 @@
 			<Metadata name="Document.ПеремещениеЭкземпляров.TabularSection.Состав.Attribute.МестоПолучатель" id="f46c24a9-2abc-48a2-8f63-6ac130b80b2f"/>
 			<Metadata name="Document.ПеремещениеЭкземпляров.Attribute.Комментарий" id="fe54b970-03e9-4a84-8f8e-31dacfa17206"/>
 		</Metadata>
-		<Metadata name="Document.ПеремещениеЭкземпляров.Form.ФормаДокумента" id="15f944e0-c300-4f82-becd-4ab12355171e" configVersion="d7050bbadfd65a4dabbb4de71eeccf5000000000"/>
-		<Metadata name="Document.ПеремещениеЭкземпляров.Form.ФормаДокумента.Form" id="15f944e0-c300-4f82-becd-4ab12355171e.0" configVersion="4a86ae3d051ab649b446945907cc875000000000"/>
+		<Metadata name="Document.ПеремещениеЭкземпляров.Form.ФормаДокумента" id="15f944e0-c300-4f82-becd-4ab12355171e" configVersion="812925ce9df1b041a775045a05d6266600000000"/>
+		<Metadata name="Document.ПеремещениеЭкземпляров.Form.ФормаДокумента.Form" id="15f944e0-c300-4f82-becd-4ab12355171e.0" configVersion="4883d9bdec3ab0428d378eca2db6585f00000000"/>
 		<Metadata name="Document.ПеремещениеЭкземпляров.ObjectModule" id="c191ba97-1e27-4feb-9d99-cccb8d9bccb5.0" configVersion="672302c08742e64d976c0c9bb2a8b82100000000"/>
+		<Metadata name="Document.ПеремещениеЭкземпляров.Template.АктПеремещения" id="956c6a48-8ed3-466f-8c05-d9b75e7a8a16" configVersion="c62945434b094e40aff338b846460dd500000000"/>
+		<Metadata name="Document.ПеремещениеЭкземпляров.Template.АктПеремещения.Template" id="956c6a48-8ed3-466f-8c05-d9b75e7a8a16.0" configVersion="648eb313a076334e918efa43f4d6d87600000000"/>
 		<Metadata name="Document.ПоступлениеИзданий" id="1c94be4a-88fc-425b-a9ce-3d1817ee2a5f" configVersion="d7ffe325e78c174ca8e6bf66730114cc00000000">
 			<Metadata name="Document.ПоступлениеИзданий.TabularSection.Экземпляры.Attribute.Экземпляр" id="0bd5b3df-ba99-431d-98e4-729f047800ee"/>
 			<Metadata name="Document.ПоступлениеИзданий.TabularSection.Экземпляры.Attribute.Издание" id="2ef1e654-480b-4667-8b9a-5de7c9ff0a78"/>
