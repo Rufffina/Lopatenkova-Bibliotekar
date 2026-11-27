@@ -188,7 +188,7 @@
 		<Metadata name="Document.АктУтратыИздания.ObjectModule" id="726aa8bc-5dc5-4ec2-89cd-2a88b304a586.0" configVersion="2fd4aa5017a23846aa03e4b93baae45200000000"/>
 		<Metadata name="Document.АктУтратыИздания.Template.АктУтраты" id="451d832e-77c0-4d47-8ff8-3af4ed73eb8b" configVersion="5fdf0267123f244da08dd6b9296a924800000000"/>
 		<Metadata name="Document.АктУтратыИздания.Template.АктУтраты.Template" id="451d832e-77c0-4d47-8ff8-3af4ed73eb8b.0" configVersion="061e6f74960f224cb9066f6cf26715b300000000"/>
-		<Metadata name="Document.БронированиеИздания" id="f7118a1c-4adc-4d56-ac78-7355cc735806" configVersion="6784387c5e05aa4fa1cd53e3c5c5403f00000000">
+		<Metadata name="Document.БронированиеИздания" id="f7118a1c-4adc-4d56-ac78-7355cc735806" configVersion="d9e86b591dccf44e9c846f9cd5d1a96a00000000">
 			<Metadata name="Document.БронированиеИздания.Attribute.Комментарий" id="07b40360-8060-4187-b6bf-6b9cd03d58ad"/>
 			<Metadata name="Document.БронированиеИздания.Attribute.Читатель" id="385a56e8-3335-40df-82ef-def66998082b"/>
 			<Metadata name="Document.БронированиеИздания.Attribute.Сотрудник" id="3ce3c83b-8055-41c6-8689-020a5058ebb8"/>
@@ -198,9 +198,11 @@
 			<Metadata name="Document.БронированиеИздания.Attribute.Издание" id="b3510b91-3273-4f1b-a0e9-deea0f754337"/>
 			<Metadata name="Document.БронированиеИздания.Attribute.ДействуетДо" id="fb781382-9bf0-47b2-b953-4c4dd8cbcb6f"/>
 		</Metadata>
-		<Metadata name="Document.БронированиеИздания.Form.ФормаДокумента" id="3e2c9906-0223-4800-a7c2-665ba6e18a2b" configVersion="f405a62048462b4dade245e5dc1c92a400000000"/>
-		<Metadata name="Document.БронированиеИздания.Form.ФормаДокумента.Form" id="3e2c9906-0223-4800-a7c2-665ba6e18a2b.0" configVersion="5b184017e971f64cab299b8b37c3842500000000"/>
+		<Metadata name="Document.БронированиеИздания.Form.ФормаДокумента" id="3e2c9906-0223-4800-a7c2-665ba6e18a2b" configVersion="9f080e82971ea7499bccbe8c0108e19d00000000"/>
+		<Metadata name="Document.БронированиеИздания.Form.ФормаДокумента.Form" id="3e2c9906-0223-4800-a7c2-665ba6e18a2b.0" configVersion="274a86fba1375143bcbbbf8812d6014c00000000"/>
 		<Metadata name="Document.БронированиеИздания.ObjectModule" id="f7118a1c-4adc-4d56-ac78-7355cc735806.0" configVersion="835f9cb604615a468c721ff8ad49006600000000"/>
+		<Metadata name="Document.БронированиеИздания.Template.КвитанцияБронирования" id="b58e229b-201f-48da-8e45-aec4547020b8" configVersion="12b2ded072241448b80b4da4869b56ab00000000"/>
+		<Metadata name="Document.БронированиеИздания.Template.КвитанцияБронирования.Template" id="b58e229b-201f-48da-8e45-aec4547020b8.0" configVersion="0fe144b5de7ab94cbaf0e34ea0ad126f00000000"/>
 		<Metadata name="Document.ВозвратИздания" id="5b1d8c7e-2368-4118-8578-96e88652cb4f" configVersion="43191664fae8b643aaf31bb87320ea2a00000000">
 			<Metadata name="Document.ВозвратИздания.TabularSection.Экземпляры.Attribute.МестоХранения" id="13379603-2be4-4f66-9dee-9cffd1db4391"/>
 			<Metadata name="Document.ВозвратИздания.Attribute.Комментарий" id="34d3478e-a228-4829-a463-7192d51adee5"/>

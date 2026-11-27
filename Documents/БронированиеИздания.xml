@@ -401,6 +401,7 @@
 				</Properties>
 			</Attribute>
 			<Form>ФормаДокумента</Form>
+			<Template>КвитанцияБронирования</Template>
 		</ChildObjects>
 	</Document>
 </MetaDataObject>
