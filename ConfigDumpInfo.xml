@@ -225,11 +225,11 @@
 			<Metadata name="Document.ВыдачаИздания.Attribute.Сотрудник" id="d180a987-3803-47ca-abdb-2595e9f426ea"/>
 			<Metadata name="Document.ВыдачаИздания.Attribute.Читатель" id="e267cf01-ad72-4617-9abd-1f5e75cf667e"/>
 		</Metadata>
-		<Metadata name="Document.ВыдачаИздания.Form.ФормаДокумента" id="8f6e0c32-57a6-4c0c-baf8-1f36562ac3ed" configVersion="a674e0189aaeaa4cb69cd72c4b79f69a00000000"/>
-		<Metadata name="Document.ВыдачаИздания.Form.ФормаДокумента.Form" id="8f6e0c32-57a6-4c0c-baf8-1f36562ac3ed.0" configVersion="d1a30ce62514d342b0efa3d7de5bea5500000000"/>
+		<Metadata name="Document.ВыдачаИздания.Form.ФормаДокумента" id="8f6e0c32-57a6-4c0c-baf8-1f36562ac3ed" configVersion="347481dd175df541bf5093b136ff428000000000"/>
+		<Metadata name="Document.ВыдачаИздания.Form.ФормаДокумента.Form" id="8f6e0c32-57a6-4c0c-baf8-1f36562ac3ed.0" configVersion="3a4b87f9c9244640a03813e6d5cc3fca00000000"/>
 		<Metadata name="Document.ВыдачаИздания.ObjectModule" id="d73f117e-32f3-41e5-9960-14a5795b0cd2.0" configVersion="9f9d1a1175b62947975c65fbda1154ea00000000"/>
-		<Metadata name="Document.ВыдачаИздания.Template.КвитанцияВыдачи" id="2c7d67e3-9834-4746-9ed4-7593a5282ddf" configVersion="30ec234640abe14b80ebc8de947bc2fa00000000"/>
-		<Metadata name="Document.ВыдачаИздания.Template.КвитанцияВыдачи.Template" id="2c7d67e3-9834-4746-9ed4-7593a5282ddf.0" configVersion="f70ea86fda103f4f80d9c583d4a44dfd00000000"/>
+		<Metadata name="Document.ВыдачаИздания.Template.КвитанцияВыдачи" id="2c7d67e3-9834-4746-9ed4-7593a5282ddf" configVersion="cd98f8969fad3c4d9f5afccdbfba801e00000000"/>
+		<Metadata name="Document.ВыдачаИздания.Template.КвитанцияВыдачи.Template" id="2c7d67e3-9834-4746-9ed4-7593a5282ddf.0" configVersion="c88decf54f161c49b17b46b58c8392bb00000000"/>
 		<Metadata name="Document.ИнвентаризацияФонда" id="1d7e6bed-ae72-4e71-802e-9062c954ae13" configVersion="9bca5c4d2cc7ab4f87390754ae3a828d00000000">
 			<Metadata name="Document.ИнвентаризацияФонда.Attribute.Библиотека" id="0b8aa1b9-6054-4693-81df-67aed3bae73d"/>
 			<Metadata name="Document.ИнвентаризацияФонда.TabularSection.Состав.Attribute.Экземпляр" id="27fc90e0-d822-4206-af93-fc2563fedee9"/>
