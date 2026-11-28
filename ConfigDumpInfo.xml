@@ -194,7 +194,7 @@
 		<Metadata name="Document.АктУтратыИздания.ObjectModule" id="726aa8bc-5dc5-4ec2-89cd-2a88b304a586.0" configVersion="2fd4aa5017a23846aa03e4b93baae45200000000"/>
 		<Metadata name="Document.АктУтратыИздания.Template.АктУтраты" id="451d832e-77c0-4d47-8ff8-3af4ed73eb8b" configVersion="5fdf0267123f244da08dd6b9296a924800000000"/>
 		<Metadata name="Document.АктУтратыИздания.Template.АктУтраты.Template" id="451d832e-77c0-4d47-8ff8-3af4ed73eb8b.0" configVersion="061e6f74960f224cb9066f6cf26715b300000000"/>
-		<Metadata name="Document.БронированиеИздания" id="f7118a1c-4adc-4d56-ac78-7355cc735806" configVersion="d9e86b591dccf44e9c846f9cd5d1a96a00000000">
+		<Metadata name="Document.БронированиеИздания" id="f7118a1c-4adc-4d56-ac78-7355cc735806" configVersion="cb5b98fc30aee046b35a0715ca14df3d00000000">
 			<Metadata name="Document.БронированиеИздания.Attribute.Комментарий" id="07b40360-8060-4187-b6bf-6b9cd03d58ad"/>
 			<Metadata name="Document.БронированиеИздания.Attribute.Читатель" id="385a56e8-3335-40df-82ef-def66998082b"/>
 			<Metadata name="Document.БронированиеИздания.Attribute.Сотрудник" id="3ce3c83b-8055-41c6-8689-020a5058ebb8"/>
@@ -206,10 +206,12 @@
 		</Metadata>
 		<Metadata name="Document.БронированиеИздания.Form.ФормаДокумента" id="3e2c9906-0223-4800-a7c2-665ba6e18a2b" configVersion="9f080e82971ea7499bccbe8c0108e19d00000000"/>
 		<Metadata name="Document.БронированиеИздания.Form.ФормаДокумента.Form" id="3e2c9906-0223-4800-a7c2-665ba6e18a2b.0" configVersion="274a86fba1375143bcbbbf8812d6014c00000000"/>
+		<Metadata name="Document.БронированиеИздания.Form.ФормаСписка" id="01f1483a-3e4d-4ea0-a694-63b96cb70847" configVersion="275d616f1816644c8e27ae471c63b6c400000000"/>
+		<Metadata name="Document.БронированиеИздания.Form.ФормаСписка.Form" id="01f1483a-3e4d-4ea0-a694-63b96cb70847.0" configVersion="6332f24639cd81438e0ecf81cfeb5f7700000000"/>
 		<Metadata name="Document.БронированиеИздания.ObjectModule" id="f7118a1c-4adc-4d56-ac78-7355cc735806.0" configVersion="835f9cb604615a468c721ff8ad49006600000000"/>
 		<Metadata name="Document.БронированиеИздания.Template.КвитанцияБронирования" id="b58e229b-201f-48da-8e45-aec4547020b8" configVersion="12b2ded072241448b80b4da4869b56ab00000000"/>
 		<Metadata name="Document.БронированиеИздания.Template.КвитанцияБронирования.Template" id="b58e229b-201f-48da-8e45-aec4547020b8.0" configVersion="0fe144b5de7ab94cbaf0e34ea0ad126f00000000"/>
-		<Metadata name="Document.ВозвратИздания" id="5b1d8c7e-2368-4118-8578-96e88652cb4f" configVersion="43191664fae8b643aaf31bb87320ea2a00000000">
+		<Metadata name="Document.ВозвратИздания" id="5b1d8c7e-2368-4118-8578-96e88652cb4f" configVersion="dec25cb51f04784c8ca9e09d4ea4b78d00000000">
 			<Metadata name="Document.ВозвратИздания.TabularSection.Экземпляры.Attribute.МестоХранения" id="13379603-2be4-4f66-9dee-9cffd1db4391"/>
 			<Metadata name="Document.ВозвратИздания.Attribute.Комментарий" id="34d3478e-a228-4829-a463-7192d51adee5"/>
 			<Metadata name="Document.ВозвратИздания.Attribute.Читатель" id="35c7492b-3389-4997-bd2b-225dbec05f36"/>
@@ -223,10 +225,12 @@
 		</Metadata>
 		<Metadata name="Document.ВозвратИздания.Form.ФормаДокумента" id="7d6ed677-695a-45b6-a856-00eb68ab9b47" configVersion="4f8864b2502c294e8b6e7153674a301000000000"/>
 		<Metadata name="Document.ВозвратИздания.Form.ФормаДокумента.Form" id="7d6ed677-695a-45b6-a856-00eb68ab9b47.0" configVersion="b860dd45b26b754fb23f15f1a2ac210600000000"/>
+		<Metadata name="Document.ВозвратИздания.Form.ФормаСписка" id="36f5d052-60f2-4ed4-98b3-6e809b5922c2" configVersion="8dee5ce091198e44807afa66cea14ff300000000"/>
+		<Metadata name="Document.ВозвратИздания.Form.ФормаСписка.Form" id="36f5d052-60f2-4ed4-98b3-6e809b5922c2.0" configVersion="88e9c0c6d92edd49b052cb81f9b87aae00000000"/>
 		<Metadata name="Document.ВозвратИздания.ObjectModule" id="5b1d8c7e-2368-4118-8578-96e88652cb4f.0" configVersion="b0421ed5a480ec4bb4fc42c7695471ad00000000"/>
 		<Metadata name="Document.ВозвратИздания.Template.КвитанцияВозврата" id="80461497-af83-4e00-bdcf-be5c42002f21" configVersion="bb31d119c50f8b47b1306b14b04bad4000000000"/>
 		<Metadata name="Document.ВозвратИздания.Template.КвитанцияВозврата.Template" id="80461497-af83-4e00-bdcf-be5c42002f21.0" configVersion="e3b62971cabdef41b17e8f028e3ee00200000000"/>
-		<Metadata name="Document.ВыдачаИздания" id="d73f117e-32f3-41e5-9960-14a5795b0cd2" configVersion="9bcda66073c207499c09225018b7888c00000000">
+		<Metadata name="Document.ВыдачаИздания" id="d73f117e-32f3-41e5-9960-14a5795b0cd2" configVersion="a07570c69da8c143a8b954e5ce430cf400000000">
 			<Metadata name="Document.ВыдачаИздания.TabularSection.Экземпляры" id="1995f503-c932-40ec-bac3-3afc3f5c65d9"/>
 			<Metadata name="Document.ВыдачаИздания.TabularSection.Экземпляры.Attribute.СрокВозврата" id="5d236d5c-7387-4b8c-8d29-f2f44028fd3f"/>
 			<Metadata name="Document.ВыдачаИздания.TabularSection.Экземпляры.Attribute.Издание" id="7b2ad28b-900c-4d87-9b27-e9c3ec487de4"/>
@@ -239,6 +243,8 @@
 		</Metadata>
 		<Metadata name="Document.ВыдачаИздания.Form.ФормаДокумента" id="8f6e0c32-57a6-4c0c-baf8-1f36562ac3ed" configVersion="347481dd175df541bf5093b136ff428000000000"/>
 		<Metadata name="Document.ВыдачаИздания.Form.ФормаДокумента.Form" id="8f6e0c32-57a6-4c0c-baf8-1f36562ac3ed.0" configVersion="3a4b87f9c9244640a03813e6d5cc3fca00000000"/>
+		<Metadata name="Document.ВыдачаИздания.Form.ФормаСписка" id="cbd9cfa3-85be-4002-8fd8-01c483c53e72" configVersion="9fac39acae603c4d874fe6705c3167eb00000000"/>
+		<Metadata name="Document.ВыдачаИздания.Form.ФормаСписка.Form" id="cbd9cfa3-85be-4002-8fd8-01c483c53e72.0" configVersion="499856a84b544645b21813181e82b77700000000"/>
 		<Metadata name="Document.ВыдачаИздания.ObjectModule" id="d73f117e-32f3-41e5-9960-14a5795b0cd2.0" configVersion="9f9d1a1175b62947975c65fbda1154ea00000000"/>
 		<Metadata name="Document.ВыдачаИздания.Template.КвитанцияВыдачи" id="2c7d67e3-9834-4746-9ed4-7593a5282ddf" configVersion="cd98f8969fad3c4d9f5afccdbfba801e00000000"/>
 		<Metadata name="Document.ВыдачаИздания.Template.КвитанцияВыдачи.Template" id="2c7d67e3-9834-4746-9ed4-7593a5282ddf.0" configVersion="c88decf54f161c49b17b46b58c8392bb00000000"/>
