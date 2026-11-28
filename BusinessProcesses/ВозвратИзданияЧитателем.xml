@@ -45,7 +45,7 @@
 			<SearchStringModeOnInputByString>Begin</SearchStringModeOnInputByString>
 			<ChoiceDataGetModeOnInputByString>Directly</ChoiceDataGetModeOnInputByString>
 			<FullTextSearchOnInputByString>DontUse</FullTextSearchOnInputByString>
-			<DefaultObjectForm/>
+			<DefaultObjectForm>BusinessProcess.ВозвратИзданияЧитателем.Form.ФормаБизнесПроцесса</DefaultObjectForm>
 			<DefaultListForm/>
 			<DefaultChoiceForm/>
 			<AuxiliaryObjectForm/>
@@ -60,6 +60,7 @@
 			<Autonumbering>true</Autonumbering>
 			<BasedOn>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратИздания</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Task.ЗадачаИсполнителяБиблиотеки</xr:Item>
 			</BasedOn>
 			<NumberPeriodicity>Nonperiodical</NumberPeriodicity>
 			<Task>Task.ЗадачаИсполнителяБиблиотеки</Task>
@@ -316,6 +317,7 @@
 					<DataHistory>Use</DataHistory>
 				</Properties>
 			</Attribute>
+			<Form>ФормаБизнесПроцесса</Form>
 		</ChildObjects>
 	</BusinessProcess>
 </MetaDataObject>
