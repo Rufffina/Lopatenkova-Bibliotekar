@@ -122,7 +122,7 @@
 				<Group>false</Group>
 				<AddressingAttributes>
 					<AddressingAttribute ref="Task.ЗадачаИсполнителяБиблиотеки.AddressingAttribute.РольИсполнителя">
-						<Value xmlns:d7p1="http://v8.1c.ru/8.3/xcf/readable" xsi:type="d7p1:DesignTimeRef">Catalog.РолиИсполнителейЗадач.Библиотекарь</Value>
+						<Value xmlns:d7p1="http://v8.1c.ru/8.3/xcf/readable" xsi:type="d7p1:DesignTimeRef">6612c5d3-cc63-4578-94a6-e39dd042c984.64212f95-59a0-4673-86e2-11f01015ccf2</Value>
 					</AddressingAttribute>
 				</AddressingAttributes>
 			</Properties>
