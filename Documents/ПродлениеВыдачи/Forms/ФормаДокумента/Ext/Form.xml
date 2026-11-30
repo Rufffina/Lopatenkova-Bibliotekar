@@ -12,6 +12,10 @@
 			</Button>
 		</ChildItems>
 	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+	</Events>
 	<ChildItems>
 		<InputField name="Номер" id="1">
 			<DataPath>Объект.Number</DataPath>
@@ -112,6 +116,16 @@
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ЭкземплярыЭкземплярКонтекстноеМеню" id="39"/>
 					<ExtendedTooltip name="ЭкземплярыЭкземплярРасширеннаяПодсказка" id="40"/>
+					<Events>
+						<Event name="OnChange">ЭкземплярыЭкземплярПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ЭкземплярыИздание" id="49">
+					<DataPath>Объект.Экземпляры.Издание</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ЭкземплярыИзданиеКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="ЭкземплярыИзданиеРасширеннаяПодсказка" id="51"/>
 				</InputField>
 				<InputField name="ЭкземплярыСтараяДатаВозврата" id="41">
 					<DataPath>Объект.Экземпляры.СтараяДатаВозврата</DataPath>

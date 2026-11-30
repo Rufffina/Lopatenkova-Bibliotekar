@@ -12,6 +12,10 @@
 			</Button>
 		</ChildItems>
 	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+	</Events>
 	<ChildItems>
 		<InputField name="Номер" id="1">
 			<DataPath>Объект.Number</DataPath>
@@ -98,6 +102,13 @@
 					<Events>
 						<Event name="OnChange">СоставЭкземплярПриИзменении</Event>
 					</Events>
+				</InputField>
+				<InputField name="СоставИздание" id="43">
+					<DataPath>Объект.Состав.Издание</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СоставИзданиеКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="СоставИзданиеРасширеннаяПодсказка" id="45"/>
 				</InputField>
 				<InputField name="СоставМестоОтправитель" id="35">
 					<DataPath>Объект.Состав.МестоОтправитель</DataPath>
