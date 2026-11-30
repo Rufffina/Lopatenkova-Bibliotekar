@@ -381,6 +381,8 @@
 			<Metadata name="InformationRegister.УчетныеЦеныЭкземпляров.Dimension.Экземпляр" id="8fc9f62a-799a-4ef8-9057-db7b25e1d45d"/>
 			<Metadata name="InformationRegister.УчетныеЦеныЭкземпляров.Resource.Цена" id="b28c0f99-82f7-4d65-ab92-00371c22320b"/>
 		</Metadata>
+		<Metadata name="InformationRegister.УчетныеЦеныЭкземпляров.Form.ФормаСписка" id="36518d8f-8d7d-4201-84cc-23f4fdd6e5de" configVersion="b2556a17d5904095a6c74870f036916f00000000"/>
+		<Metadata name="InformationRegister.УчетныеЦеныЭкземпляров.Form.ФормаСписка.Form" id="36518d8f-8d7d-4201-84cc-23f4fdd6e5de.0" configVersion="b2556a17d5904095a6c74870f036916f00000001"/>
 		<Metadata name="Language.Русский" id="8179c18a-4f3d-43d1-9a2d-605e7e2832f1" configVersion="4f3102b6524d6847bd587edf0aac286600000000"/>
 		<Metadata name="Report.ИзданияНаРукахПоЧитателям" id="a669859c-70a0-4d24-a100-d1bdb47abae2" configVersion="837f4f4ad859fc44acdb4aeadfa42aa800000000"/>
 		<Metadata name="Report.ИзданияНаРукахПоЧитателям.Template.ОсновнаяСхемаКомпоновкиДанных" id="12933514-215b-4144-868b-6e421d4221ac" configVersion="3fa091f04de6914897df500cee30473d00000000"/>
