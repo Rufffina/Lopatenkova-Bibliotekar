@@ -14,7 +14,10 @@
 			<IncludeInCommandInterface>true</IncludeInCommandInterface>
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
-			<Picture/>
+			<Picture>
+				<xr:Ref>CommonPicture.Отчетность</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ОстаткиФонда</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ИзданияНаРукахУЧитателей</xr:Item>
@@ -24,6 +27,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Report.ПросроченныеВозвраты</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.СтатистикаКниговыдачи</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.КарточкаЧитателя</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.Отчетность</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

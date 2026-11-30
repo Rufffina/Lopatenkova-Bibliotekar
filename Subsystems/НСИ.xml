@@ -14,7 +14,10 @@
 			<IncludeInCommandInterface>true</IncludeInCommandInterface>
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
-			<Picture/>
+			<Picture>
+				<xr:Ref>CommonPicture.НСИ</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Жанры</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.РазделыКаталога</xr:Item>
@@ -33,6 +36,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ПричиныСписания</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ПоставщикиИзданий</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.РаботаСОбслуживаниемЧитателей</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonPicture.НСИ</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

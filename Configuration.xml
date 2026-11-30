@@ -255,6 +255,11 @@
 			<Subsystem>ОбслуживаниеЧитателей</Subsystem>
 			<Subsystem>Отчетность</Subsystem>
 			<Subsystem>Администрирование</Subsystem>
+			<CommonPicture>НСИ</CommonPicture>
+			<CommonPicture>Администрирование</CommonPicture>
+			<CommonPicture>ОбслуживаниеЧитателей</CommonPicture>
+			<CommonPicture>ФондИзданий</CommonPicture>
+			<CommonPicture>Отчетность</CommonPicture>
 			<Role>АдминистраторСистемы</Role>
 			<Role>Библиотекарь</Role>
 			<Role>ЗаведующийБиблиотекой</Role>
