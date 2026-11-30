@@ -177,4 +177,7 @@
 			<Action>ОформитьВыдачуПоБрони</Action>
 		</Command>
 	</Commands>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
 </Form>
